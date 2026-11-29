@@ -3354,5 +3354,105 @@
     "source": "sabah.com.tr",
     "url": "https://www.sabah.com.tr/trend/galeri/dunya/groktan-cocuk-istismari-skandali-gercek-fotograflar-mustehcen-goruntulere-donusturuldu-abdde-teknoloji-devine-pes-pese-iki-ayri-dava",
     "title": "Grok’tan çocuk istismarı skandalı: Gerçek fotoğraflar müstehcen görüntülere dönüştürüldü! ABD’de teknoloji devine peş peşe iki ayrı dava - Sabah"
+  },
+  {
+    "id": "AUTO-357d26c8ffe7",
+    "title": "Aydın'da çocuğa cinsel istismar iddiasıyla 4 şüpheli tutuklandı",
+    "title_en": "4 suspects arrested on allegations of child sexual abuse in Aydın",
+    "summary": "Aydın'ın Efeler ilçesinde 13 yaşındaki kız çocuğuna yönelik cinsel istismar iddiaları üzerine gözaltına alınan 6 kişiden 4'ü tutuklandı.",
+    "summary_en": "Four out of six suspects detained over allegations of sexual abuse against a 13-year-old girl in the Efeler district of Aydın were arrested.",
+    "date": "",
+    "area": "Ovaeymir Mahallesi",
+    "district": "Efeler",
+    "province": "Aydın",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı iddiası",
+    "legal_en": "Allegation of child sexual abuse",
+    "sources": [
+      {
+        "publisher": "cumhuriyet.com.tr",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/aydin-da-13-yasindaki-cocuga-cinsel-istismar-iddiasi-4-cocuk-tutuklandi-2560251"
+      }
+    ],
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/aydin-da-13-yasindaki-cocuga-cinsel-istismar-iddiasi-4-cocuk-tutuklandi-2560251",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-11-29T14:23:39.650395+00:00"
+  },
+  {
+    "id": "AUTO-9dabba7c58c8",
+    "title": "Aydın'da çocuk istismarı iddiasıyla 4 kişi tutuklandı",
+    "title_en": "Four suspects arrested over child abuse allegations in Aydın",
+    "summary": "Aydın'ın Efeler ilçesinde 13 yaşındaki kız çocuğuna yönelik cinsel istismar iddiasıyla gözaltına alınan 6 kişiden 4'ü tutuklandı, 2'si adli kontrol şartıyla serbest bırakıldı.",
+    "summary_en": "Four out of six suspects detained over allegations of sexual abuse against a 13-year-old girl in Efeler district of Aydın were arrested, while two were released under judicial control.",
+    "date": "2026-11-29",
+    "area": "Ovaeymir Mahallesi",
+    "district": "Efeler",
+    "province": "Aydın",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı iddiası",
+    "legal_en": "Allegation of child sexual abuse",
+    "sources": [
+      {
+        "publisher": "ntv.com.tr",
+        "url": "https://www.ntv.com.tr/turkiye/13-yasindaki-kiza-cinsel-istismar-iddiasi-6-cocuktan-4u-tutuklandi-1753050"
+      }
+    ],
+    "source": "ntv.com.tr",
+    "url": "https://www.ntv.com.tr/turkiye/13-yasindaki-kiza-cinsel-istismar-iddiasi-6-cocuktan-4u-tutuklandi-1753050",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-11-29T14:23:39.650429+00:00"
+  },
+  {
+    "id": "AUTO-74bc00fef071",
+    "title": "Aydın'da çocuğa cinsel istismar iddiasıyla 4 tutuklama",
+    "title_en": "4 arrested in Aydın over alleged child sexual abuse",
+    "summary": "Aydın'ın Efeler ilçesinde 13 yaşındaki kız çocuğuna yönelik cinsel istismar iddiasıyla gözaltına alınan 6 şüpheliden 4'ü tutuklandı, 2'si adli kontrolle serbest bırakıldı.",
+    "summary_en": "Out of 6 suspects detained over the alleged sexual abuse of a 13-year-old child in Efeler district of Aydın, 4 were arrested and 2 were released under judicial control.",
+    "date": "2026-11-28",
+    "area": "Ovaeymir Mahallesi",
+    "district": "Efeler",
+    "province": "Aydın",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Cinsel istismar iddiası",
+    "legal_en": "Allegation of sexual abuse",
+    "sources": [
+      {
+        "publisher": "habercitv.com.tr",
+        "url": "https://www.habercitv.com.tr/aydinda-13-yasindaki-cocuga-cinsel-istismar-iddiasi-4-tutuklama"
+      }
+    ],
+    "source": "habercitv.com.tr",
+    "url": "https://www.habercitv.com.tr/aydinda-13-yasindaki-cocuga-cinsel-istismar-iddiasi-4-tutuklama",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-11-29T14:23:39.650441+00:00"
+  },
+  {
+    "id": "REVIEW-160d4a52faa7",
+    "status": "review",
+    "reason": "The article discusses a technology company developing software tools to detect child abuse imagery, rather than reporting a specific physical incident or case in Turkey.",
+    "source": "bloomberght.com",
+    "url": "https://www.bloomberght.com/openai-cocuk-istismari-goruntulerini-tespit-etmek-icin-yeni-arac-gelistirdi-3794809",
+    "title": "OpenAI, çocuk istismarı görüntülerini tespit etmek için yeni araç geliştirdi - Bloomberght"
+  },
+  {
+    "id": "REVIEW-50f5e1e105d4",
+    "status": "review",
+    "reason": "The incident is a financial fraud (dolandırıcılık) case and does not fall under the targeted categories of gender-based violence, abuse, assault, or femicide.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/tapuda-sazan-sarmali-yontemiyle-3-5-milyon-liralik-vurgun-16-tutuklama-2559851",
+    "title": "'Tapuda sazan sarmalı' yöntemiyle 3,5 milyon liralık vurgun: 16 tutuklama - Cumhuriyet"
   }
 ]
