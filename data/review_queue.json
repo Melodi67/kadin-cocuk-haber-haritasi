@@ -3454,5 +3454,53 @@
     "source": "cumhuriyet.com.tr",
     "url": "https://www.cumhuriyet.com.tr/turkiye/tapuda-sazan-sarmali-yontemiyle-3-5-milyon-liralik-vurgun-16-tutuklama-2559851",
     "title": "'Tapuda sazan sarmalı' yöntemiyle 3,5 milyon liralık vurgun: 16 tutuklama - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-e08f4d669b29",
+    "status": "review",
+    "reason": "The article is a speech by the President regarding policies, statistics, and general statements on combating violence against women, rather than reporting a specific criminal incident.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/cumhurbaskani-erdogan-kadina-yonelik-siddetle-mucadeleyi-surdurecegiz/",
+    "title": "Cumhurbaşkanı Erdoğan: Kadına yönelik şiddetle mücadeleyi sürdüreceğiz - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-fd6ebfc4c52d",
+    "status": "review",
+    "reason": "The article is about diplomatic relations and historical ties between Turkey and Mongolia, and does not report a public-interest crime incident such as violence, abuse, or harassment.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/ciftci-turkiye-ile-mogolistan-arasindaki-baglar-yuzyillar-oncesine-dayaniyor/",
+    "title": "Çiftçi: Türkiye ile Moğolistan arasındaki bağlar yüzyıllar öncesine dayanıyor - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-42d45ebdf1a3",
+    "status": "review",
+    "reason": "The article is about financial statistics regarding card payments and contains no reports of violent crime, assault, abuse, or public interest safety incidents within the scope of the news map.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turkiyede-kartli-odeme-hacmi-buyuyor-ekim-ayinda-odemeler-yuzde-32-artis-kaydetti/",
+    "title": "Türkiye’de kartlı ödeme hacmi büyüyor: Ekim ayında ödemeler yüzde 32 artış kaydetti - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-1ebfa68bf730",
+    "status": "review",
+    "reason": "Bu metin bir suç veya şiddet olayını değil, belediyenin öğretmenler günü kutlama ziyaretini içermektedir.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/baskan-koseden-ogretmenlere-cicekli-kutlama/",
+    "title": "Başkan Köse’den öğretmenlere çiçekli kutlama - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-a5ef94712f9f",
+    "status": "review",
+    "reason": "The text describes a parliamentary discussion in the Turkish Grand National Assembly (TBMM) concerning general statistics, political debates, and policy evaluations regarding violence against women, rather than reporting a specific criminal incident with verifiable local details.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/siyaset/akp-li-ismin-hanim-ve-kari-sozlerine-meclis-te-sert-tepki-bu-konusma-nereye-gidiyor-2559407",
+    "title": "AKP'li ismin 'hanım' ve 'karı' sözlerine Meclis'te sert tepki: 'Bu konuşma nereye gidiyor?' - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-ee29b5149c3d",
+    "status": "review",
+    "reason": "The article reports on an awareness march and press statement against violence against women, not a specific new incident of crime.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/milasta-kadina-yonelik-siddete-karsi-farkindalik-yuruyusu/",
+    "title": "Milas’ta kadına yönelik şiddete karşı farkındalık yürüyüşü - Adliye Haber"
   }
 ]
