@@ -3502,5 +3502,89 @@
     "source": "adliyehaber.com.tr",
     "url": "https://www.adliyehaber.com.tr/milasta-kadina-yonelik-siddete-karsi-farkindalik-yuruyusu/",
     "title": "Milas’ta kadına yönelik şiddete karşı farkındalık yürüyüşü - Adliye Haber"
+  },
+  {
+    "id": "AUTO-95a5185f810c",
+    "title": "Kadıköy'de Cinsel Saldırı İddiasıyla İki Şüpheli Hakkında Dava Açıldı",
+    "title_en": "Trial Opened Against Two Suspects Over Alleged Sexual Assault in Kadıköy",
+    "summary": "İstanbul Kadıköy'de bir kadının uyuşturucu etkisi altındayken cinsel saldırıya uğradığı iddiasıyla hazırlanan iddianame mahkemeye sunuldu. Başsavcılık iki şüpheli hakkında hapis cezası talep etti.",
+    "summary_en": "An indictment regarding allegations that a woman was sexually assaulted while under the influence of drugs in Kadıköy, Istanbul, has been submitted to the court. The Chief Public Prosecutor's Office demanded prison sentences for two suspects.",
+    "date": "2024-06-11",
+    "area": "",
+    "district": "Kadıköy",
+    "province": "İstanbul",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Nitelikli cinsel saldırı ve basit cinsel saldırı suçlamalarıyla kamu davası",
+    "legal_en": "Public lawsuit filed on charges of qualified and simple sexual assault",
+    "sources": [
+      {
+        "publisher": "adliyehaber.com.tr",
+        "url": "https://www.adliyehaber.com.tr/kadikoyde-uyusturucu-etkisindeki-kadina-cinsel-saldiri-iddiasi-samet-cicek-ve-zeki-kerem-sevincliye-agir-ceza-davasi/"
+      }
+    ],
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/kadikoyde-uyusturucu-etkisindeki-kadina-cinsel-saldiri-iddiasi-samet-cicek-ve-zeki-kerem-sevincliye-agir-ceza-davasi/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-02T00:00:09.902099+00:00"
+  },
+  {
+    "id": "REVIEW-af74768027a6",
+    "status": "review",
+    "reason": "The article is about a political speech regarding energy policies and does not report a crime or incident relevant to the news map.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/taytak-turkiye-yuzyili-enerjide-de-bagimsiz-turkiyenin-yuzyili-olacaktir/",
+    "title": "Taytak: Türkiye Yüzyılı, enerjide de bağımsız Türkiye’nin yüzyılı olacaktır - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-bb491bf2be77",
+    "status": "review",
+    "reason": "The article is about an educational symposium discussing PISA performance and does not describe a safety incident or crime.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turkiyenin-pisa-performansi-ankarada-duzenlenen-sempozyumda-ele-alindi/",
+    "title": "Türkiye’nin PISA performansı Ankara’da düzenlenen sempozyumda ele alındı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-32c663d02fec",
+    "status": "review",
+    "reason": "The article is about an upcoming movie release (Avengers: Doomsday), not a real-world news incident or crime.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/tv-rehberi/avengers-doomsday-ne-zaman-cikacak-avengers-doomsday-konusu-ne-oyunculari-kimler-2559665",
+    "title": "Avengers: Doomsday ne zaman çıkacak? Avengers: Doomsday konusu ne, oyuncuları kimler? - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-574291c7b4a3",
+    "status": "review",
+    "reason": "The text is a political speech commenting on general violence against women statistics and policy rather than reporting a specific, verifiable individual incident.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/ozel-hicbir-kadin-kendi-hayatinin-nobetini-tutmak-zorunda-kalmamalidir/",
+    "title": "Özel: Hiçbir kadın kendi hayatının nöbetini tutmak zorunda kalmamalıdır - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-89bc04d1a4fd",
+    "status": "review",
+    "reason": "The article reports a general roundup and extradition of 44 individuals across 9 foreign countries by the Ministry of Interior, rather than a specific local incident tied to a single province or district.",
+    "source": "ankahaber.net",
+    "url": "https://ankahaber.net/haber/icisleri-bakanligi-9-ulkede-yakalanan-44-kisi-turkiye-ye-iade-edildi-ed3df18c",
+    "title": "İçişleri Bakanlığı: \"9 ülkede yakalanan 44 kişi Türkiye'ye iade edildi\" - Anka Haber"
+  },
+  {
+    "id": "REVIEW-006f29e202fa",
+    "status": "review",
+    "reason": "The article is about a speech by the Health Minister regarding domestic pharmaceutical production, health statistics, and congress details, not a public-interest crime incident report.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bakan-memisoglu-ilaclarin-yuzde-92si-turkiyede-uretiliyor/",
+    "title": "Bakan Memişoğlu: İlaçların yüzde 92’si Türkiye’de üretiliyor - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-a9d4bb0fb6c9",
+    "status": "review",
+    "reason": "The article is about a congratulatory letter sent by the Minister of Education to teachers for Teachers' Day and does not describe any public-interest incident or crime.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bakan-tekinden-ogretmenlere-24-kasim-mektubu/",
+    "title": "Bakan Tekin’den öğretmenlere 24 Kasım mektubu - Adliye Haber"
   }
 ]
