@@ -3586,5 +3586,57 @@
     "source": "adliyehaber.com.tr",
     "url": "https://www.adliyehaber.com.tr/bakan-tekinden-ogretmenlere-24-kasim-mektubu/",
     "title": "Bakan Tekin’den öğretmenlere 24 Kasım mektubu - Adliye Haber"
+  },
+  {
+    "id": "AUTO-53508e9e9772",
+    "title": "İstanbul'da Çocuğa Cinsel İstismar İddiasıyla İddianame",
+    "title_en": "Indictment Filed Over Alleged Child Sexual Abuse in Istanbul",
+    "summary": "İstanbul Anadolu Cumhuriyet Başsavcılığı, 15 yaşındaki bir çocuğa yönelik cinsel istismar iddialarına ilişkin soruşturmayı tamamlayarak iddianame hazırladı. Tutuklu şüphelinin TCK 103/2 kapsamında cezalandırılması talep edildi.",
+    "summary_en": "The Istanbul Anadolu Chief Public Prosecutor's Office completed an investigation and filed an indictment regarding allegations of child sexual abuse against a 15-year-old. The detained suspect faces charges under the Turkish Penal Code.",
+    "date": "2025-12-06",
+    "area": "",
+    "district": "Anadolu",
+    "province": "İstanbul",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun nitelikli cinsel istismarı (TCK 103/2)",
+    "legal_en": "Qualified child sexual abuse (TPC Art. 103/2)",
+    "sources": [
+      {
+        "publisher": "adliyehaber.com.tr",
+        "url": "https://www.adliyehaber.com.tr/istanbulda-15-yasindaki-cocuga-cinsel-istismar-iddiasi-adem-karatas-tutuklu-yargilaniyor/"
+      }
+    ],
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/istanbulda-15-yasindaki-cocuga-cinsel-istismar-iddiasi-adem-karatas-tutuklu-yargilaniyor/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-03T05:15:44.184505+00:00"
+  },
+  {
+    "id": "REVIEW-6eb08a06c0ba",
+    "status": "review",
+    "reason": "Olay İngiltere'de gerçekleştiği için Türkiye kamu yararı haritası kapsamı dışındadır.",
+    "source": "tr.euronews.com",
+    "url": "https://tr.euronews.com/2026/11/20/ingilterede-kocasi-tarafindan-uyusturulan-kadini-istismar-eden-4-erkek-suclu-bulundu",
+    "title": "İngiltere'de uyuşturulan kadını istismar eden 4 erkek suçlu bulundu - Euronews.com"
+  },
+  {
+    "id": "REVIEW-2b64e51b068c",
+    "status": "review",
+    "reason": "The article is about a political video release regarding a legal and political controversy involving a former minister's release from custody, which does not fall under the required public-interest crime map categories (such as gender-based violence, abuse, or assault).",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/yeni-parti-den-fatma-betul-sayan-kaya-nin-tahliyesine-gondermeli-video-menfaat-ortakliginiz-belli-2559304",
+    "title": "YENİ Parti'den Fatma Betül Sayan Kaya'nın tahliyesine göndermeli video: 'Menfaat ortaklığınız belli!' - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-576a0122e8e9",
+    "status": "review",
+    "reason": "The article is a political statement about economic conditions and does not report a specific incident of violence or crime.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/agiralioglu-calisarak-fakirlesiyoruz/",
+    "title": "Ağıralioğlu: Çalışarak fakirleşiyoruz - Adliye Haber"
   }
 ]
