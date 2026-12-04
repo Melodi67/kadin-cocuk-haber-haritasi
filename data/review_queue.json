@@ -3638,5 +3638,97 @@
     "source": "adliyehaber.com.tr",
     "url": "https://www.adliyehaber.com.tr/agiralioglu-calisarak-fakirlesiyoruz/",
     "title": "Ağıralioğlu: Çalışarak fakirleşiyoruz - Adliye Haber"
+  },
+  {
+    "id": "AUTO-a339958f21ba",
+    "title": "Tiyatro yönetmenine çocuğun cinsel istismarı suçundan hapis cezası",
+    "title_en": "Theater director sentenced to prison for child sexual abuse",
+    "summary": "Antalya'da 2011 yılında 13 yaşındaki bir çocuğa yönelik cinsel istismar suçundan yargılanan tiyatro yönetmeni, mahkeme tarafından toplam 11 yıl 5 ay 15 gün hapis cezasına çarptırıldı.",
+    "summary_en": "A theater director tried for the sexual abuse of a 13-year-old child in Antalya in 2011 was sentenced by the court to a total of 11 years, 5 months, and 15 days in prison.",
+    "date": "2011-07-01",
+    "area": "",
+    "district": "",
+    "province": "Antalya",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı, Kişiyi hürriyetinden yoksun kılma",
+    "legal_en": "Child sexual abuse, Deprivation of liberty",
+    "sources": [
+      {
+        "publisher": "cumhuriyet.com.tr",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/13-yasindaki-cocugu-istismar-eden-tiyatro-yonetmenine-11-yil-5-ay-hapis-cezasi-2561725"
+      }
+    ],
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/13-yasindaki-cocugu-istismar-eden-tiyatro-yonetmenine-11-yil-5-ay-hapis-cezasi-2561725",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-04T06:08:14.812766+00:00"
+  },
+  {
+    "id": "REVIEW-293944d7af38",
+    "status": "review",
+    "reason": "The text discusses general statistics, advocacy statements, and a retrospective reference to a parliamentary report rather than reporting a specific new verifiable incident for the map.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/27-kasim-cocuk-yasta-evliliklerle-mucadele-gunu-her-gun-22-kiz-cocugu-evlendiriliyor-2560081",
+    "title": "27 Kasım Çocuk Yaşta Evliliklerle Mücadele Günü: Her gün 22 kız çocuğu evlendiriliyor - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-e7e95cf99fab",
+    "status": "review",
+    "reason": "The incident is a drug trafficking operation and does not fall under the targeted categories of gender-based violence, domestic violence, child abuse, sexual assault, or sexual harassment.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/mersin-de-uyusturucu-operasyonu-19-kisi-tutuklandi-2561449",
+    "title": "Mersin’de uyuşturucu operasyonu: 19 kişi tutuklandı - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-70602cd8eab6",
+    "status": "review",
+    "reason": "The article is about diplomatic and economic meetings between Russian and Turkish officials, not a public-interest crime or incident map event.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/rusyadan-turkiye-ile-yeni-yatirim-ve-enerji-mesaji-ortakligi-gelistirmeye-haziriz/",
+    "title": "Rusya’dan Türkiye ile yeni yatırım ve enerji mesajı: Ortaklığı geliştirmeye hazırız - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-881a98656098",
+    "status": "review",
+    "reason": "The incident is a general physical altercation between business owners and their relatives resulting in injuries, which does not fall under the specific categories of gender-based violence, domestic violence, child abuse, sexual assault, or sexual harassment required for the news map.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/sakarya-da-cigkofteciler-birbirine-girdi-7-yarali-2560976",
+    "title": "Sakarya'da çiğköfteciler birbirine girdi: 7 yaralı - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-5db5d6b57a18",
+    "status": "review",
+    "reason": "Olay İtalya'da meydana gelmiştir ve Türkiye ile ilgili kamu yararı taşımamaktadır.",
+    "source": "ahaber.com.tr",
+    "url": "https://www.ahaber.com.tr/dunya/2026/11/26/italyada-katolik-kilisesinde-cocuk-istismari-raporu-aciklandi",
+    "title": "İtalya'da Katolik Kilisesi'nde istismar skandalı! 20 yılda 57 rahip hapis cezası aldı - A Haber"
+  },
+  {
+    "id": "REVIEW-4d6fcb0bb22f",
+    "status": "review",
+    "reason": "The article is about a sports and ministry announcement regarding the Olympic Games vision and does not report a crime or incident meeting the news map criteria.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bakan-bak-turkiyenin-spor-birikimini-olimpiyat-vizyonuyla-bulusturuyoruz/",
+    "title": "Bakan Bak: Türkiye’nin spor birikimini olimpiyat vizyonuyla buluşturuyoruz - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-9c381b6ccd0c",
+    "status": "review",
+    "reason": "The article is a political commentary and critique regarding statements made by a politician about a political figure and process. It does not report on a specific criminal incident such as violence, assault, abuse, or femicide.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/ozdag-ocalan-ile-birlikte-iki-uluslu-bir-devlet-projesi-uzerinde-mi-calisiyorsunuz/",
+    "title": "Özdağ: Öcalan ile birlikte iki uluslu bir devlet projesi üzerinde mi çalışıyorsunuz - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-31f7e1634ff0",
+    "status": "review",
+    "reason": "The incident is an accidental drowning, not related to the target categories of violence or abuse.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/baraj-golunde-kaybolan-gencin-cansiz-bedenine-ulasildi-2560262",
+    "title": "Baraj gölünde kaybolan gencin cansız bedenine ulaşıldı - Cumhuriyet"
   }
 ]
