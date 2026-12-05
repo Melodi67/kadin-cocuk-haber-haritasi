@@ -3730,5 +3730,93 @@
     "source": "cumhuriyet.com.tr",
     "url": "https://www.cumhuriyet.com.tr/turkiye/baraj-golunde-kaybolan-gencin-cansiz-bedenine-ulasildi-2560262",
     "title": "Baraj gölünde kaybolan gencin cansız bedenine ulaşıldı - Cumhuriyet"
+  },
+  {
+    "id": "AUTO-fe1f9f968fe1",
+    "title": "Kadıköy'de cinsel taciz iddiasıyla şüpheli yakalandı",
+    "title_en": "Suspect detained over alleged sexual harassment in Kadıköy",
+    "summary": "İstanbul Kadıköy'de kadınlara yönelik cinsel tacizde bulunduğu iddia edilen şüpheli polis ekiplerince yakalandı. Beş kadın tarafından teşhis edilen şüphelinin emniyetteki işlemleri sürüyor.",
+    "summary_en": "A suspect allegedly harassing women in Kadıköy, Istanbul, was detained by police. Identified by five women, the suspect's police procedures are ongoing.",
+    "date": "2026-11-23",
+    "area": "Eğitim Mahallesi",
+    "district": "Kadıköy",
+    "province": "İstanbul",
+    "category": "sexual_harassment",
+    "type": "sexual_harassment",
+    "legal": "Cinsel taciz iddiası",
+    "legal_en": "Allegation of sexual harassment",
+    "sources": [
+      {
+        "publisher": "milliyet.com.tr",
+        "url": "https://www.milliyet.com.tr/gundem/kadikoyde-taciz-iddiasi-supheliyi-5-kadin-teshis-etti-7708269"
+      }
+    ],
+    "source": "milliyet.com.tr",
+    "url": "https://www.milliyet.com.tr/gundem/kadikoyde-taciz-iddiasi-supheliyi-5-kadin-teshis-etti-7708269",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-05T14:30:18.345778+00:00"
+  },
+  {
+    "id": "AUTO-f0cc80729e16",
+    "title": "Okul Saldırganının Manifestosundaki Cinsel Taciz İddiaları Mahkemeye Taşındı",
+    "title_en": "Sexual Harassment Claims in School Attacker's Manifesto Brought to Court",
+    "summary": "Kahramanmaraş'taki okul saldırısına ilişkin davanın ikinci duruşmasında, saldırganın manifestosunda yer alan cinsel taciz iddiaları avukatlar tarafından gündeme getirilerek araştırılması talep edildi.",
+    "summary_en": "During the second hearing of the trial regarding the school attack in Kahramanmaraş, sexual harassment claims in the attacker's manifesto were brought up by lawyers who requested an investigation.",
+    "date": "",
+    "area": "",
+    "district": "",
+    "province": "Kahramanmaraş",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel taciz iddiasının araştırılması talebi",
+    "legal_en": "Request to investigate sexual harassment allegation",
+    "sources": [
+      {
+        "publisher": "iha.com.tr",
+        "url": "https://www.iha.com.tr/kahramanmaras-haberleri/okul-saldirganinin-manifestosundaki-cinsel-taciz-iddialari-mahkemeye-tasindi-526156609"
+      }
+    ],
+    "source": "iha.com.tr",
+    "url": "https://www.iha.com.tr/kahramanmaras-haberleri/okul-saldirganinin-manifestosundaki-cinsel-taciz-iddialari-mahkemeye-tasindi-526156609",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-05T14:30:18.345818+00:00"
+  },
+  {
+    "id": "REVIEW-97a21b2dbd99",
+    "status": "review",
+    "reason": "The article is about a diplomatic meeting between a Turkish Deputy Foreign Minister and a Libya delegation regarding irregular migration, and contains no incident related to violence, crime, or public-interest map criteria.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/kulaklikaya-libya-heyetini-kabul-etti/",
+    "title": "Kulaklıkaya, Libya heyetini kabul etti - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-f7960fd13171",
+    "status": "review",
+    "reason": "The incident is related to national security, counter-terrorism operations, and geopolitical developments outside Turkey, which falls outside the scope of public-interest gender-based violence or domestic incidents tracked by the news map.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/teror-orgutu-pkk-irak-in-kuzeyindeki-14-barinma-alanini-daha-bosaltti-2558607",
+    "title": "Terör örgütü PKK, Irak'ın kuzeyindeki 14 barınma alanını daha boşalttı - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-d1a0cee022f5",
+    "status": "review",
+    "reason": "The incident occurred outside of Turkey (WVU Medicine Children's / Şerif ofisi indicates the US), making it ineligible for a Turkish public-interest news map.",
+    "source": "hurriyet.com.tr",
+    "url": "https://www.hurriyet.com.tr/galeri-2-yasindaki-cocugu-175-kez-doktora-goturdu-midesine-tup-bile-taktirdi-cocuk-elinden-alininca-gercek-ortaya-cikti-evdeki-manzara-da-43392135/9",
+    "title": "2 yaşındaki çocuğu 175 kez doktora götürdü, midesine tüp bile taktırdı! Çocuk elinden alınınca gerçek ortaya çıktı: Evdeki manzara da korkunç - Hürriyet"
+  },
+  {
+    "id": "REVIEW-82b9be5fcb6c",
+    "status": "review",
+    "reason": "The incident occurred outside of Turkey (USA/Philippines) and does not involve Turkish jurisdiction or public interest relevant to Turkey.",
+    "source": "birgun.net",
+    "url": "https://www.birgun.net/haber/meghan-markle-in-babasina-cocuk-istismari-materyali-suclamasi-40-yila-kadar-hapisle-karsi-karsiya-748342",
+    "title": "Meghan Markle'ın babasına çocuk istismarı materyali suçlaması: 40 yıla kadar hapisle karşı karşıya - BirGün Gazetesi"
   }
 ]
