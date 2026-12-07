@@ -3842,5 +3842,65 @@
     "source": "adliyehaber.com.tr",
     "url": "https://www.adliyehaber.com.tr/bakan-tekinden-24-kasim-ogretmenler-gunu-mesaji/",
     "title": "Bakan Tekin’den 24 Kasım Öğretmenler Günü mesajı - Adliye Haber"
+  },
+  {
+    "id": "AUTO-f9b1e7bf5caf",
+    "title": "Yeraltı dizisi oyuncusuna cinsel saldırı suçundan hapis cezası",
+    "title_en": "TV series actor sentenced for sexual assault",
+    "summary": "Bir dizi setinde kostüm tasarımcısına cinsel saldırıda bulunduğu yargı kararıyla sabitlenen oyuncu Erdal Ayna hakkında 1 yıl 8 ay hapis cezası verilerek hükmün açıklanması geri bırakıldı.",
+    "summary_en": "Actor Erdal Ayna was sentenced to 1 year and 8 months in prison, with the verdict's announcement postponed, after a court ruled he sexually assaulted a costume designer.",
+    "date": "2025-11-06",
+    "area": "",
+    "district": "",
+    "province": "",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Basit cinsel saldırı, sarkıntılık düzeyinde kalması, TCK 102 ve TCK 62",
+    "legal_en": "Simple sexual assault, TCK Article 102 and Article 62",
+    "sources": [
+      {
+        "publisher": "gunhaber.com.tr",
+        "url": "https://www.gunhaber.com.tr/haber/yeralti-dizisi-oyuncusu-erdal-ayna-ya-taciz-cezasi/579064/"
+      }
+    ],
+    "source": "gunhaber.com.tr",
+    "url": "https://www.gunhaber.com.tr/haber/yeralti-dizisi-oyuncusu-erdal-ayna-ya-taciz-cezasi/579064/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-07T17:14:54.381447+00:00"
+  },
+  {
+    "id": "REVIEW-0b283f08dba0",
+    "status": "review",
+    "reason": "The article is about foreign trade statistics and a civil society organization fair, not an incident of violence, crime, or public-interest safety map event.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bolat-islam-ulkeleriyle-dis-ticaret-hacmimiz-1228-milyar-dolara-ulasti/",
+    "title": "Bolat: İslam ülkeleriyle dış ticaret hacmimiz 122,8 milyar dolara ulaştı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-47b807782e2e",
+    "status": "review",
+    "reason": "The article is about infrastructure and trade negotiations between Turkey and Iraq (Kalkınma Yolu Projesi) and does not contain any crime or incident relevant to the news map categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/uraloglu-kalkinma-yolu-bolge-ekonomisine-yeni-bir-ivme-kazandiracak/",
+    "title": "Uraloğlu: Kalkınma yolu bölge ekonomisine yeni bir ivme kazandıracak - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-695a95b6134c",
+    "status": "review",
+    "reason": "The incident takes place in Italy, outside of Turkey, making it ineligible for the Turkey public-interest news map.",
+    "source": "birgun.net",
+    "url": "https://www.birgun.net/haber/italya-da-katolik-kilisesinde-cocuk-istismari-20-yilda-880-vaka-748525",
+    "title": "İtalya'da Katolik Kilisesinde çocuk istismarı: 20 yılda 880 vaka! - BirGün Gazetesi"
+  },
+  {
+    "id": "REVIEW-07b9b411f3c2",
+    "status": "review",
+    "reason": "The article is about a National Security Council (MGK) meeting and general state policies regarding national security, counter-terrorism, and foreign relations, not a specific criminal incident falling within the target categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/milli-guvenlik-kurulunda-terorusuz-turkiye-vurgusu/",
+    "title": "Millî Güvenlik Kurulu’nda ”Terörüsüz Türkiye” vurgusu - Adliye Haber"
   }
 ]
