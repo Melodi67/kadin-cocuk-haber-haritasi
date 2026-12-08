@@ -3902,5 +3902,113 @@
     "source": "adliyehaber.com.tr",
     "url": "https://www.adliyehaber.com.tr/milli-guvenlik-kurulunda-terorusuz-turkiye-vurgusu/",
     "title": "Millî Güvenlik Kurulu’nda ”Terörüsüz Türkiye” vurgusu - Adliye Haber"
+  },
+  {
+    "id": "AUTO-3855e793d2d8",
+    "title": "İHD'den Bingöl Üniversitesi çağrısı: Taciz soruşturması şeffaf yürütülmeli",
+    "title_en": "İHD's call from Bingöl University: Harassment investigation must be conducted transparently",
+    "summary": "Bingöl Üniversitesi'nde bir öğrencinin tez görüşmesinde cinsel tacize uğradığı iddiasıyla savcılığa suç duyurusunda bulunmasının ardından İHD Bingöl Temsilciliği, sürecin şeffaf ve tarafsız bir şekilde soruşturulması çağrısı yaptı.",
+    "summary_en": "Following a student's criminal complaint to the prosecutor's office alleging sexual harassment during a thesis meeting at Bingöl University, the İHD Bingöl Representative Office called for a transparent and impartial investigation.",
+    "date": "",
+    "area": "",
+    "district": "",
+    "province": "Bingöl",
+    "category": "sexual_harassment",
+    "type": "sexual_harassment",
+    "legal": "Cinsel taciz iddiasıyla suç duyurusu",
+    "legal_en": "Criminal complaint on grounds of sexual harassment allegation",
+    "sources": [
+      {
+        "publisher": "bianet.org",
+        "url": "https://bianet.org/haber/ihd-den-bingol-universitesi-cagrisi-taciz-sorusturmasi-seffaf-yurutulmeli-326088"
+      }
+    ],
+    "source": "bianet.org",
+    "url": "https://bianet.org/haber/ihd-den-bingol-universitesi-cagrisi-taciz-sorusturmasi-seffaf-yurutulmeli-326088",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-08T16:55:55.341427+00:00"
+  },
+  {
+    "id": "REVIEW-ba7715fa9866",
+    "status": "review",
+    "reason": "The incident occurred in the United Kingdom (London to Wigan), which is outside Turkey. Incidents must take place in Turkey for this public-interest news map.",
+    "source": "londragazete.com",
+    "url": "https://londragazete.com/index.php/2026/12/07/londradan-wigana-giden-trende-uyuyan-kadina-cinsel-saldiri/",
+    "title": "Londra’dan Wigan’a giden trende uyuyan kadına cinsel saldırı - Londra Gazete"
+  },
+  {
+    "id": "REVIEW-820a6f5b4ed5",
+    "status": "review",
+    "reason": "The article is a general press statement and call to action by a union representative regarding violence against female healthcare workers on the International Day for the Elimination of Violence against Women, rather than a report on a specific verifiable incident.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/saglik-senden-kadin-saglik-calisanlari-icin-siddete-karsi-butuncul-mucadele-cagrisi/",
+    "title": "Sağlık-Sen’den kadın sağlık çalışanları için şiddete karşı bütüncül mücadele çağrısı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-729b6fba08c2",
+    "status": "review",
+    "reason": "The article is about diplomatic political consultations between Turkey and Ecuador, which is unrelated to public-interest incidents such as violence, abuse, or crime.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turkiye-ekvator-siyasi-istisarelerinin-7-turu-ankarada-gerceklestirildi/",
+    "title": "Türkiye-Ekvator siyasi istişarelerinin 7. turu Ankara’da gerçekleştirildi - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-7d86814be427",
+    "status": "review",
+    "reason": "Olay ABD'de gerçekleşmiştir, Türkiye ile ilgili değildir.",
+    "source": "hurriyet.com.tr",
+    "url": "https://www.hurriyet.com.tr/dunya/dehset-evi-polis-kamerasiyla-goruntulendi-13-cocuk-korkunc-kosullarda-tutulmus-43404578",
+    "title": "Dehşet evi polis kamerasıyla görüntülendi: 13 çocuk korkunç koşullarda tutulmuş - Hürriyet"
+  },
+  {
+    "id": "REVIEW-0d1bc4631dcf",
+    "status": "review",
+    "reason": "The article is about a political visit and discussion regarding the economic issues and demands of healthcare workers, not a public-interest crime map incident such as violence, assault, or abuse.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/saglik-calisanlarinin-sorunlari-iyi-parti-izmir-yonetimi-ile-demokratik-saglik-senin-gundeminde/",
+    "title": "Sağlık çalışanlarının sorunları İYİ Parti İzmir yönetimi ile Demokratik Sağlık Sen’in gündeminde - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-a99d081b36bc",
+    "status": "review",
+    "reason": "The text describes a fictional movie ('Tavşan İmparatorluğu') rather than a real-world news incident.",
+    "source": "sigortacigazetesi.com.tr",
+    "url": "https://sigortacigazetesi.com.tr/tavsan-imparatorlugu/",
+    "title": "Tavşan İmparatorluğu - Sigortacı Gazetesi"
+  },
+  {
+    "id": "REVIEW-ecacdcb1bb63",
+    "status": "review",
+    "reason": "The article is about energy policies and domestic oil production targets, not a violent crime or public-interest incident relevant to the map.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bayraktar-2040ta-petrol-tuketiminde-yerli-kaynaklarin-payini-yuzde-100e-cikaracagiz/",
+    "title": "Bayraktar: 2040’ta petrol tüketiminde yerli kaynakların payını yüzde 100’e çıkaracağız - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-50dcbf987438",
+    "status": "review",
+    "reason": "The article is about political immunity summaries of proceedings (fezlike) sent to the Ministry of Justice regarding members of parliament, which is a political and legislative process rather than a direct report of a local public-interest criminal incident suitable for a crime map.",
+    "source": "kibrispostasi.com",
+    "url": "https://www.kibrispostasi.com/c36-TURKIYE/n622308-turkiyede-ozel-sarigul-agbaba-ve-akdogan-hakkinda-dokunulmazlik-fezlekesi",
+    "title": "Türkiye'de Özel, Sarıgül, Ağbaba ve Akdoğan hakkında dokunulmazlık fezlekesi - Kıbrıs Postası"
+  },
+  {
+    "id": "REVIEW-413995b61953",
+    "status": "review",
+    "reason": "The article is a general statistical report and press briefing by the provincial governor regarding overall crime statistics, security operations, and general data for a specific month, rather than reporting on a specific verifiable individual criminal incident.",
+    "source": "miahaber.com.tr",
+    "url": "https://www.miahaber.com.tr/haberler/vali-erol-ordunun-guvenlik-bilancosunu-paylasti",
+    "title": "Vali Erol, Ordu'nun güvenlik bilançosunu paylaştı - MİA Haber"
+  },
+  {
+    "id": "REVIEW-f4474ad767a7",
+    "status": "review",
+    "reason": "Olay Türkiye sınırları dışında (Fransa'da) gerçekleşmiştir.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/dunya/fransa-da-cocuk-istismari-sebekesine-operasyon-14-kisi-gozaltinda-2563181",
+    "title": "Fransa'da çocuk istismarı şebekesine operasyon: 14 kişi gözaltında - Cumhuriyet"
   }
 ]
