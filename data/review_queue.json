@@ -4010,5 +4010,105 @@
     "source": "cumhuriyet.com.tr",
     "url": "https://www.cumhuriyet.com.tr/dunya/fransa-da-cocuk-istismari-sebekesine-operasyon-14-kisi-gozaltinda-2563181",
     "title": "Fransa'da çocuk istismarı şebekesine operasyon: 14 kişi gözaltında - Cumhuriyet"
+  },
+  {
+    "id": "AUTO-0af506baa515",
+    "title": "Sinema sektöründe cinsel saldırı davasında karar: Sanığa hapis cezası",
+    "title_en": "Court rules in sexual assault case within cinema sector: Defendant receives prison sentence",
+    "summary": "Kostüm tasarımcısı Berfin Öztürk, Afyon'dan İstanbul'a dönüş yolculuğunda oyuncu Erdal Ayna'nın cinsel saldırısına uğradığını açıkladı. Mahkeme, sanığa basit cinsel saldırı suçundan hapis cezası vererek hükmün açıklanmasını geri bıraktı.",
+    "summary_en": "Costume designer Berfin Öztürk stated she was sexually assaulted by actor Erdal Ayna during a return journey from Afyon to Istanbul. The court sentenced the defendant for simple sexual assault and deferred the verdict.",
+    "date": "2025-11-06",
+    "area": "",
+    "district": "",
+    "province": "Afyonkarahisar",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Basit cinsel saldırı",
+    "legal_en": "Simple sexual assault",
+    "sources": [
+      {
+        "publisher": "12punto.com.tr",
+        "url": "https://12punto.com.tr/gundem/yeralti-dizisinden-taciz-davasiyla-gundeme-gelen-erdal-ayna-hakkinda-aciklama-161575"
+      },
+      {
+        "publisher": "karadenizgazete.com.tr",
+        "url": "https://karadenizgazete.com.tr/foto-galeri/yeralti-dizisinin-oyuncusu-erdal-ayna-hakkinda-cinsel-saldiri-karari/635742"
+      }
+    ],
+    "source": "12punto.com.tr",
+    "url": "https://12punto.com.tr/gundem/yeralti-dizisinden-taciz-davasiyla-gundeme-gelen-erdal-ayna-hakkinda-aciklama-161575",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-09T19:07:38.035844+00:00"
+  },
+  {
+    "id": "AUTO-9fe21b4c18e8",
+    "title": "Bingöl'de Cinsel Taciz İddiasıyla Gözaltına Alınan Akademisyen Serbest Bırakıldı",
+    "title_en": "Academician Detained for Alleged Sexual Harassment Released in Bingöl",
+    "summary": "Bingöl Üniversitesi'nde bir öğrenciye cinsel tacizde bulunduğu iddiasıyla gözaltına alınan akademisyen adli işlemlerin ardından serbest bırakıldı. Cumhuriyet Başsavcılığı soruşturmayı sürdürürken, üniversite yönetimi idari inceleme başlattı.",
+    "summary_en": "An academician detained at Bingöl University on allegations of sexual harassment against a student was released following legal procedures. The Chief Public Prosecutor's Office continues the investigation, and the university launched an administrative probe.",
+    "date": "2026-12-04",
+    "area": "",
+    "district": "",
+    "province": "Bingöl",
+    "category": "sexual_harassment",
+    "type": "sexual_harassment",
+    "legal": "Cinsel taciz",
+    "legal_en": "Sexual harassment",
+    "sources": [
+      {
+        "publisher": "diyarbakirsoz.com",
+        "url": "https://diyarbakirsoz.com/turkiye/akademisyen-serbest-birakildi-572303"
+      }
+    ],
+    "source": "diyarbakirsoz.com",
+    "url": "https://diyarbakirsoz.com/turkiye/akademisyen-serbest-birakildi-572303",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-09T19:07:38.035879+00:00"
+  },
+  {
+    "id": "REVIEW-bbd77afa818b",
+    "status": "review",
+    "reason": "The article is about diplomatic talks between Turkey and Greece and does not contain any incidents related to violence, crime, or public-interest news map criteria.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turkiye-yunanistan-pozitif-gundem-10uncu-tur-gorusmeleri-ankarada-yapildi/",
+    "title": "Türkiye-Yunanistan Pozitif Gündem 10’uncu tur görüşmeleri Ankara’da yapıldı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-fceea1a075fb",
+    "status": "review",
+    "reason": "The article is about a financial grant agreement between the World Bank and Turkey for university hospitals' earthquake resilience preparation and does not involve any gender-based violence, abuse, or related criminal incidents.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/dunya-bankasindan-turkiyeye-universite-hastaneleri-projesi-icin-3-milyon-dolarlik-hibe/",
+    "title": "Dünya Bankası’ndan Türkiye’ye üniversite hastaneleri projesi için 3 milyon dolarlık hibe - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-868727ef2dae",
+    "status": "review",
+    "reason": "The article is about a cultural festival showcasing Turkish handicrafts in Saudi Arabia and does not report on any public-interest incident within the scope of gender-based violence, assault, abuse, or related legal categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/etnospor-kultur-festivalinde-turk-el-sanatlari-tanitildi/",
+    "title": "Etnospor Kültür Festivali’nde Türk el sanatları tanıtıldı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-553d671fa5d4",
+    "status": "review",
+    "reason": "The article is about the publication of the Turkish Red Crescent Law in the Official Gazette and does not describe a crime, incident, or violence falling under the targeted categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turk-kizilay-kanunu-resmi-gazetede-yayimlandi/",
+    "title": "Türk Kızılay Kanunu Resmi Gazete’de yayımlandı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-c1c698fab1db",
+    "status": "review",
+    "reason": "The incident involves an investigation regarding drug offenses and prostitution/facilitation, which does not fall under the targeted gender-based violence, sexual assault, harassment, domestic violence, femicide, or child abuse categories required for public-interest news mapping.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/yeni-parti-milletvekili-namik-tan-in-oglu-aras-tan-gozaltina-alindi-2559580",
+    "title": "YENİ Parti Milletvekili Namık Tan'ın oğlu Aras Tan gözaltına alındı - Cumhuriyet"
   }
 ]
