@@ -4110,5 +4110,145 @@
     "source": "cumhuriyet.com.tr",
     "url": "https://www.cumhuriyet.com.tr/turkiye/yeni-parti-milletvekili-namik-tan-in-oglu-aras-tan-gozaltina-alindi-2559580",
     "title": "YENİ Parti Milletvekili Namık Tan'ın oğlu Aras Tan gözaltına alındı - Cumhuriyet"
+  },
+  {
+    "id": "AUTO-4d35e2f61314",
+    "title": "Gebze’de Çocuğa Karşı Cinsel Taciz Suçundan 3 Kişi Tutuklandı",
+    "title_en": "3 Persons Arrested for Sexual Harassment Against a Child in Gebze",
+    "summary": "Kocaeli'nin Gebze ilçesinde çocuğa karşı cinsel taciz suçundan hapis cezası bulunan 3 şüpheli, güvenlik güçlerince yakalanarak çıkarıldıkları mahkemece tutuklandı.",
+    "summary_en": "In Gebze, Kocaeli, 3 suspects with prison sentences for sexual harassment against a child were arrested by security forces and sent to prison by the court.",
+    "date": "2026-12-03",
+    "area": "",
+    "district": "Gebze",
+    "province": "Kocaeli",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğa karşı cinsel taciz",
+    "legal_en": "Sexual harassment against a child",
+    "sources": [
+      {
+        "publisher": "daricagazetesi.com.tr",
+        "url": "https://www.daricagazetesi.com.tr/gebzede-cocuga-karsi-cinsel-taciz-sucundan-3-kisi-tutuklandi/58182"
+      }
+    ],
+    "source": "daricagazetesi.com.tr",
+    "url": "https://www.daricagazetesi.com.tr/gebzede-cocuga-karsi-cinsel-taciz-sucundan-3-kisi-tutuklandi/58182",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-10T21:02:08.017177+00:00"
+  },
+  {
+    "id": "AUTO-da4c26a9c1fe",
+    "title": "Yargıtay'dan cinsel taciz ve huzur bozma kararı",
+    "title_en": "Supreme Court ruling on sexual harassment and disturbing peace",
+    "summary": "Adana'da bir kadına yönelik sözleri nedeniyle yargılanan sanık hakkında Yargıtay sürecinin tamamlanmasıyla mahkumiyet kararı onandı.",
+    "summary_en": "The conviction of a defendant tried for statements made towards a woman was upheld following the completion of the Supreme Court process in Adana.",
+    "date": "",
+    "area": "",
+    "district": "Tufanbeyli",
+    "province": "Adana",
+    "category": "sexual_harassment",
+    "type": "sexual_harassment",
+    "legal": "Kişilerin huzur ve sükununu bozma",
+    "legal_en": "Disturbing the peace and tranquility of individuals",
+    "sources": [
+      {
+        "publisher": "turkiyegazetesi.com.tr",
+        "url": "https://www.turkiyegazetesi.com.tr/gundem/hapis-cezasi-getiren-iltifat-kendisini-reddeden-kadina-cok-guzelsin-dedi-son-noktayi-1834111"
+      }
+    ],
+    "source": "turkiyegazetesi.com.tr",
+    "url": "https://www.turkiyegazetesi.com.tr/gundem/hapis-cezasi-getiren-iltifat-kendisini-reddeden-kadina-cok-guzelsin-dedi-son-noktayi-1834111",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-10T21:02:08.017211+00:00"
+  },
+  {
+    "id": "AUTO-44b4befded4c",
+    "title": "22 İlde Dijital Suç Şebekesine Operasyon: 27 Gözaltı",
+    "title_en": "Digital Crime Network Operation Across 22 Provinces: 27 Detained",
+    "summary": "Ankara Cumhuriyet Başsavcılığı koordinesinde 22 ilde düzenlenen operasyonda, çocuk istismarı, şantaj ve şiddet içerikli paylaşımlar yaptığı belirtilen C31K adlı dijital suç ağının üyesi olduğu öne sürülen 27 şüpheli gözaltına alındı.",
+    "summary_en": "In operations across 22 provinces coordinated by the Ankara Chief Public Prosecutor's Office, 27 suspects alleged to be members of the digital crime network C31K were detained over child abuse and extortion content.",
+    "date": "2026-09-12",
+    "area": "",
+    "district": "",
+    "province": "Ankara",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocukların kullanıldığı müstehcen içerikleri yaymak, şantaj, suçu ve suçluyu övmek",
+    "legal_en": "Disseminating obscene content involving children, extortion, praising crime and criminals",
+    "sources": [
+      {
+        "publisher": "milliyet.com.tr",
+        "url": "https://www.milliyet.com.tr/gundem/c31kdan-764e-dijital-suc-sebekesi-dunyayi-saran-karanlik-aglar-7658578"
+      }
+    ],
+    "source": "milliyet.com.tr",
+    "url": "https://www.milliyet.com.tr/gundem/c31kdan-764e-dijital-suc-sebekesi-dunyayi-saran-karanlik-aglar-7658578",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-10T21:02:08.017226+00:00"
+  },
+  {
+    "id": "REVIEW-634dadf5320f",
+    "status": "review",
+    "reason": "The article reports on political parliamentary immunity dossiers (fezleke) prepared by prosecutors for members of parliament, which is a political and legislative news item rather than an eligible public-interest crime map incident fitting the required criteria.",
+    "source": "bbc.com",
+    "url": "https://www.bbc.com/turkce/articles/cwy80290m3pdo",
+    "title": "Özgür Özel dahil 4 milletvekili hakkında dokunulmazlık fezlekesi - BBC"
+  },
+  {
+    "id": "REVIEW-0f00776b8391",
+    "status": "review",
+    "reason": "The incident is a residential building fire with no relevance to gender-based violence, domestic violence, or child abuse.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/kadikoy-de-14-katli-binada-cikan-yangin-sonduruldu-23-kisi-tahliye-edildi-2563301",
+    "title": "Kadıköy’de 14 katlı binada çıkan yangın söndürüldü: 23 kişi tahliye edildi - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-438d27eebdf3",
+    "status": "review",
+    "reason": "The incident occurred outside of Turkey (USA/New Mexico), so it is not relevant to a Turkish public-interest news map.",
+    "source": "milliyet.com.tr",
+    "url": "https://www.milliyet.com.tr/teknoloji/groka-cocuk-istismari-suclamasi-new-mexicoda-elon-muska-dava-acildi-7712665",
+    "title": "Grok'a çocuk istismarı suçlaması: New Mexico'da Elon Musk'a dava açıldı - Milliyet"
+  },
+  {
+    "id": "REVIEW-14f57fd97115",
+    "status": "review",
+    "reason": "The article is an opinion piece/editorial discussing a policy concern regarding the integration of the e-Nabız health database with the UYAP judicial system. It does not report on a specific individual crime or incident, but rather discusses systemic privacy risks, potential legal scenarios, and past KVKK decisions.",
+    "source": "haber.sol.org.tr",
+    "url": "https://haber.sol.org.tr/haber/felakete-kapi-aralaniyor-e-nabizin-uyapa-entegrasyonunun-yol-acabilecegi-felaketlerin",
+    "title": "Felakete kapı aralanıyor: E-Nabız’ın UYAP’a entegrasyonunun yol açabileceği felaketlerin farkında mıyız? - soL Haber"
+  },
+  {
+    "id": "REVIEW-1a21a320ada6",
+    "status": "review",
+    "reason": "The article is a political commentary and opinion piece regarding economic issues, public resources, and governance, rather than a specific reported crime or incident.",
+    "source": "ankahaber.net",
+    "url": "https://ankahaber.net/haber/gursel-tekin-kamu-kaynaklarini-kotuye-kullananlar-hakkinda-bagimsiz-yargi-surecleri-isletilmeli-b3b7502a",
+    "title": "Gürsel Tekin: \"Kamu kaynaklarını kötüye kullananlar hakkında bağımsız yargı süreçleri işletilmeli\" - Anka Haber"
+  },
+  {
+    "id": "REVIEW-0e86d9763671",
+    "status": "review",
+    "reason": "The article discusses a proposed regulatory policy and legal reform regarding artificial intelligence chatbots in the UK, rather than reporting on a specific, localized criminal incident.",
+    "source": "sabah.com.tr",
+    "url": "https://www.sabah.com.tr/trend/galeri/dunya/ingilterede-cocuk-istismari-skandallari-bardagi-tasirdi-yapay-zekaya-siki-denetim-geliyor",
+    "title": "İngiltere’de çocuk istismarı skandalları bardağı taşırdı: Yapay zekaya sıkı denetim geliyor! - Sabah"
+  },
+  {
+    "id": "REVIEW-456b926e1a4d",
+    "status": "review",
+    "reason": "The article discusses a legislative proposal (kanun teklifi) by political party members to introduce 'enforced disappearances' as a distinct crime in the penal code, rather than reporting a specific criminal incident.",
+    "source": "evrensel.net",
+    "url": "https://www.evrensel.net/haber/6013284/emep-li-vekillerden-zorla-kaybettirmeler-icin-kanun-teklifi-agirlastirilmis-muebbet-verilsin-zamanasimi-islemesin",
+    "title": "EMEP’li vekillerden 'zorla kaybettirmeler' için kanun teklifi: Ağırlaştırılmış müebbet verilsin, zamanaşımı işlemesin - Evrensel"
   }
 ]
