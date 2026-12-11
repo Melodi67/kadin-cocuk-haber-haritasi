@@ -4250,5 +4250,81 @@
     "source": "evrensel.net",
     "url": "https://www.evrensel.net/haber/6013284/emep-li-vekillerden-zorla-kaybettirmeler-icin-kanun-teklifi-agirlastirilmis-muebbet-verilsin-zamanasimi-islemesin",
     "title": "EMEP’li vekillerden 'zorla kaybettirmeler' için kanun teklifi: Ağırlaştırılmış müebbet verilsin, zamanaşımı işlemesin - Evrensel"
+  },
+  {
+    "id": "AUTO-f9b29820ef9c",
+    "title": "Mersin'de Market Çalışanını Vuran Şüpheli İntihar Etti",
+    "title_en": "Suspect Who Shot Market Worker in Mersin Committed Suicide",
+    "summary": "Mersin'in Silifke ilçesinde marketteki parayı vermeyen kadın çalışanı silahla yaralayan şüpheli, polisin düzenlediği operasyon sırasında intihar etti.",
+    "summary_en": "The suspect who shot and wounded a female market worker for refusing to hand over money in Silifke, Mersin, committed suicide during a police operation.",
+    "date": "2026-11-23",
+    "area": "Sarıcalar",
+    "district": "Silifke",
+    "province": "Mersin",
+    "category": "other",
+    "type": "other",
+    "legal": "Silahlı yaralama ve soygun girişimi",
+    "legal_en": "Armed assault and attempted robbery",
+    "sources": [
+      {
+        "publisher": "cumhuriyet.com.tr",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/kasadaki-parayi-vermeyen-calisani-vurmustu-soygun-suphelisi-intihar-etti-2560559"
+      }
+    ],
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/kasadaki-parayi-vermeyen-calisani-vurmustu-soygun-suphelisi-intihar-etti-2560559",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-11T22:06:53.676343+00:00"
+  },
+  {
+    "id": "REVIEW-f4992ac47848",
+    "status": "review",
+    "reason": "The article is about international trade negotiations between Turkey and Canada, and does not report on a gender-based violence, abuse, or public-interest crime incident.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turkiye-kanada-sta-muzakerelerinde-ilk-tur-tamamlandi/",
+    "title": "Türkiye-Kanada STA müzakerelerinde ilk tur tamamlandı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-569ece736ccf",
+    "status": "review",
+    "reason": "The article is a political commentary and news piece about past statements and political reactions regarding a politician, not a specific reportable crime incident for the news map.",
+    "source": "haber.sol.org.tr",
+    "url": "https://haber.sol.org.tr/haber/yeni-partiden-tepki-ceken-bekir-bozdag-mesaji-biz-ondan-raziyiz-417030",
+    "title": "Yeni Parti’den tepki çeken Bekir Bozdağ mesajı: ‘Biz ondan razıyız…’ - soL Haber"
+  },
+  {
+    "id": "REVIEW-c11d5ae161cc",
+    "status": "review",
+    "reason": "Bu haber ekonomi, ticaret ve iş zirvesi ile ilgilidir. Şiddet, suç veya kamu güvenliği ihlali içermemektedir.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turkiye-arap-ulkeleri-is-zirvesi-istanbulda-toplandi-100-milyar-dolarlik-hedef/",
+    "title": "Türkiye-Arap Ülkeleri İş Zirvesi İstanbul’da toplandı: 100 milyar dolarlık hedef - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-c85ca15ae572",
+    "status": "review",
+    "reason": "The article is about an artist painting endemic flowers in watercolor and does not report a crime or incident related to the required categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turkiyenin-endemik-cicekleri-sulu-boyayla-hayat-buluyor/",
+    "title": "Türkiye’nin endemik çiçekleri sulu boyayla hayat buluyor - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-7aff2b2df770",
+    "status": "review",
+    "reason": "The article is about the approval of an amendment to a financing agreement between Turkey and the European Commission, which is unrelated to the monitored crime categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turkiye-ile-avrupa-komisyonu-arasindaki-finansman-anlasmasina-zeyilname-onaylandi/",
+    "title": "Türkiye ile Avrupa Komisyonu arasındaki finansman anlaşmasına zeyilname onaylandı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-3e6caf008f95",
+    "status": "review",
+    "reason": "The article describes a financial money laundering investigation that also mentions separate allegations of sexual crimes without specific verifiable incident details for those allegations, and the core event is financial crime rather than gender-based violence or child abuse incidents meeting the mapping criteria.",
+    "source": "habercitv.com.tr",
+    "url": "https://www.habercitv.com.tr/sarigulun-adi-gecen-kara-para-sorusturmasinda-9-gozalti",
+    "title": "Sarıgül'ün adı geçen kara para soruşturmasında 9 gözaltı - Haberci TV"
   }
 ]
