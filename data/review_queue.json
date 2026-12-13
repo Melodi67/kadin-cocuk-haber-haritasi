@@ -4494,5 +4494,45 @@
     "source": "adliyehaber.com.tr",
     "url": "https://www.adliyehaber.com.tr/dmm-turk-f-16larinin-somalide-saldiri-duzenledigi-iddialarini-yalanladi/",
     "title": "DMM, Türk F-16’larının Somali’de saldırı düzenlediği iddialarını yalanladı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-a612e563dbe2",
+    "status": "review",
+    "reason": "The text details multiple cold case investigations and arrests across different provinces announced by the Minister of Justice, containing multiple distinct events that cannot be combined into a single structured incident entry under the schema rules.",
+    "source": "rudaw.net",
+    "url": "https://www.rudaw.net/turkish/categories/trkiye/1289126/bakan-g%C3%BCrlek-a%C3%A7%C4%B1klad%C4%B1-faili-me%C3%A7hul-kalan-4-cinayet-dosyas%C4%B1-ayd%C4%B1nlat%C4%B1ld%C4%B1",
+    "title": "Bakan Gürlek açıkladı: Faili meçhul kalan 4 cinayet dosyası aydınlatıldı - Rudaw"
+  },
+  {
+    "id": "REVIEW-5a058c1995cf",
+    "status": "review",
+    "reason": "The text is an opinion column and political commentary discussing general political agendas, fund controversies, and public debates rather than reporting a specific verified criminal incident on the ground.",
+    "source": "egetelgraf.com",
+    "url": "https://egetelgraf.com/dondan-fona",
+    "title": "Yunus KARAKAYA: Dondan fona - Ege Telgraf"
+  },
+  {
+    "id": "REVIEW-72c8e36c225f",
+    "status": "review",
+    "reason": "The article is a political news report discussing parliamentary committee research, legal statements, and general policy debates regarding early marriages, rather than a specific actionable crime report.",
+    "source": "haber7.com",
+    "url": "https://m.haber7.com/guncel/haber/1969731-erken-yasta-evlilik-suc-olmaya-devam-etmelidir",
+    "title": "\"Erken yaşta evlilik suç olmaya devam etmelidir\" - Haber 7"
+  },
+  {
+    "id": "REVIEW-b39b951a2e15",
+    "status": "review",
+    "reason": "Bu haber siyasi bir konuşma, sanayi ve teknoloji yatırımları ile bütçe görüşmelerini konu almaktadır. Herhangi bir suç veya şiddet olayı içermemektedir.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bakan-kacir-turkiyenin-istikbalini-baskalarinin-teknolojik-tercihlerine-mahkum-etmeyiz/",
+    "title": "Bakan Kacır: Türkiye’nin istikbalini başkalarının teknolojik tercihlerine mahkum etmeyiz - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-46143402a2c7",
+    "status": "review",
+    "reason": "The incident is a drug trafficking/possession operation, which does not fall under the required categories (sexual assault, sexual harassment, domestic violence, femicide, child abuse, or other public-interest gender-based/rights violation crimes tracked by this map).",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-yilbasi-oncesi-uyusturucu-operasyonu-2-kisi-gozaltinda-2563328",
+    "title": "İstanbul'da yılbaşı öncesi 'uyuşturucu' operasyonu: 2 kişi gözaltında - Cumhuriyet"
   }
 ]
