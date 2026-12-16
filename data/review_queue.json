@@ -4614,5 +4614,49 @@
     "source": "dongqiudi.com",
     "url": "https://m.dongqiudi.com/tr/news/396318",
     "title": "Rogério Caboclo, São Paulo yönetim kuruluna seçildi; kadın üyelerin tepkisi sürüyor - 懂球帝"
+  },
+  {
+    "id": "AUTO-ac4595e3ccc3",
+    "title": "Uygulamadan araç çağıran kadına cinsel saldırı iddiası",
+    "title_en": "Allegation of sexual assault against woman who called a ride via app",
+    "summary": "İstanbul Şişli'de uygulama üzerinden araç çağıran bir kadın, sürücü tarafından ormanlık alana götürülerek cinsel saldırıya uğradığını iddia ederek şikayetçi oldu. Soruşturma devam ediyor.",
+    "summary_en": "A woman who called a ride via an app in Istanbul's Şişli district filed a complaint alleging sexual assault by the driver in a wooded area. The investigation is ongoing.",
+    "date": "2026-09-13",
+    "area": "Nişantaşı",
+    "district": "Şişli",
+    "province": "İstanbul",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel Saldırı İddiası",
+    "legal_en": "Allegation of Sexual Assault",
+    "sources": [
+      {
+        "publisher": "turkiyegazetesi.com.tr",
+        "url": "https://www.turkiyegazetesi.com.tr/3-sayfa/uygulamadan-arac-cagiran-genc-kadina-cinsel-saldiri-iddiasi-gozlerini-ormanda-acti-1835873"
+      }
+    ],
+    "source": "turkiyegazetesi.com.tr",
+    "url": "https://www.turkiyegazetesi.com.tr/3-sayfa/uygulamadan-arac-cagiran-genc-kadina-cinsel-saldiri-iddiasi-gozlerini-ormanda-acti-1835873",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-16T16:06:53.954518+00:00"
+  },
+  {
+    "id": "REVIEW-a4e9d5c69102",
+    "status": "review",
+    "reason": "The incident described is a civil lawsuit filed by a state attorney general against a technology corporation in the USA, which falls outside the geographical and thematic scope of local public-interest news mapping for Turkey.",
+    "source": "ahaber.com.tr",
+    "url": "https://www.ahaber.com.tr/gundem/2026/12/16/abdde-metaya-cocuk-istismari-davasi",
+    "title": "Meta'ya çocuk istismarı ve dolandırıcılık davası! Michigan Başsavcılığı harekete geçti - A Haber"
+  },
+  {
+    "id": "REVIEW-98097cf660e4",
+    "status": "review",
+    "reason": "The article is an opinion piece discussing a public figure, political history, sociology, and international news. It contains no reports of a specific crime or public-interest incident relevant to the tracking categories.",
+    "source": "sabah.com.tr",
+    "url": "https://www.sabah.com.tr/yazarlar/salih-tuna/2026/12/16/yasasaydi-ne-derdi",
+    "title": "Yaşasaydı ne derdi? - Sabah"
   }
 ]
