@@ -4534,5 +4534,85 @@
     "source": "cumhuriyet.com.tr",
     "url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-yilbasi-oncesi-uyusturucu-operasyonu-2-kisi-gozaltinda-2563328",
     "title": "İstanbul'da yılbaşı öncesi 'uyuşturucu' operasyonu: 2 kişi gözaltında - Cumhuriyet"
+  },
+  {
+    "id": "AUTO-94058081a69b",
+    "title": "Eşi tarafından uyuşturularak yıllarca cinsel istismara uğrayan kadın yaşadıklarını anlattı",
+    "title_en": "Woman speaks out after being drugged and sexually abused by her husband for years",
+    "summary": "İngiltere'de bir kadın, eşi tarafından yıllarca uyuşturularak tecavüze uğradığını ve başka erkeklerin de cinsel istismarına maruz bırakıldığını açıkladı. Eşi ve istismara karışan diğer erkekler mahkemede suçlu bulundu.",
+    "summary_en": "A woman in the UK revealed she was drugged and raped by her husband for years, and subjected to sexual abuse by other men. Her husband and other involved men were convicted in court.",
+    "date": "2024-07-04",
+    "area": "",
+    "district": "Swindon",
+    "province": "Wiltshire",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Nitelikli cinsel saldırı, tecavüz ve uyuşturucu madde vererek suç işleme",
+    "legal_en": "Sexual assault, rape, and administering a substance with intent",
+    "sources": [
+      {
+        "publisher": "bbc.com",
+        "url": "https://www.bbc.com/turkce/articles/cw62pmznqrrno"
+      }
+    ],
+    "source": "bbc.com",
+    "url": "https://www.bbc.com/turkce/articles/cw62pmznqrrno",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-16T01:22:39.476337+00:00"
+  },
+  {
+    "id": "AUTO-73c1cf2201b2",
+    "title": "Iğdır'da şifacılık adı altında çocuk istismarı davası açıldı",
+    "title_en": "Child abuse trial opened under the guise of faith healing in Iğdır",
+    "summary": "Iğdır'da şifacılık ve dini sohbet adı altında çocuklara şiddet uygulandığı ve cinsel istismarda bulunulduğu iddialarına ilişkin hazırlanan iddianame kabul edildi; 17 sanık hakkında dava açıldı, 2 kişi tutuklandı.",
+    "summary_en": "An indictment regarding allegations of child abuse and violence under the guise of faith healing and religious gatherings in Iğdır was accepted; 17 defendants are on trial and 2 were arrested.",
+    "date": "2023-01-01",
+    "area": "",
+    "district": "Tuzluca",
+    "province": "Iğdır",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı, kasten yaralama, nitelikli kasten yaralama",
+    "legal_en": "Child sexual abuse, intentional injury, qualified intentional injury",
+    "sources": [
+      {
+        "publisher": "birgun.net",
+        "url": "https://www.birgun.net/haber/dava-3-yil-sonra-acildi-sifacilik-adi-altinda-cocuk-istismari-751867"
+      }
+    ],
+    "source": "birgun.net",
+    "url": "https://www.birgun.net/haber/dava-3-yil-sonra-acildi-sifacilik-adi-altinda-cocuk-istismari-751867",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-16T01:22:39.476375+00:00"
+  },
+  {
+    "id": "REVIEW-2ec30d94fbab",
+    "status": "review",
+    "reason": "The article is a political opinion column discussing parliamentary immunity, political debates, and allegations mentioned in legal memorandums (fezlekeler) rather than reporting on a standalone criminal incident for a public-interest news map.",
+    "source": "hurriyet.com.tr",
+    "url": "https://www.hurriyet.com.tr/yazarlar/nedim-sener/ozele-dokunulmazlik-sarigulu-de-kurtarir-mi-ya-sarigulun-dokunulmazligi-ne-olacak-43413321",
+    "title": "Özel’e dokunulmazlık Sarıgül’ü de kurtarır mı? Ya Sarıgül’ün dokunulmazlığı ne olacak | Nedim ŞENER Köşe Yazısı - Hürriyet"
+  },
+  {
+    "id": "REVIEW-8907b4dd9fdf",
+    "status": "review",
+    "reason": "The article discusses political immunity lifting summaries (fezke) prepared by the prosecutor's office for members of parliament, which does not fall under the specific public-interest news map categories such as gender-based violence, abuse, or assault incidents targeting individuals in a localized crime context.",
+    "source": "habercitv.com.tr",
+    "url": "https://www.habercitv.com.tr/ozgur-ozel-ve-mustafa-sarigule-dokunulmazlik-fezlekesi",
+    "title": "Özgür Özel ve Mustafa Sarıgül'e dokunulmazlık fezlekesi - Haberci TV"
+  },
+  {
+    "id": "REVIEW-3a0a8860542d",
+    "status": "review",
+    "reason": "The incident described took place in Brazil and is outside Turkey, and the article discusses a sports club board election involving past allegations, not a new Turkish public-interest incident.",
+    "source": "dongqiudi.com",
+    "url": "https://m.dongqiudi.com/tr/news/396318",
+    "title": "Rogério Caboclo, São Paulo yönetim kuruluna seçildi; kadın üyelerin tepkisi sürüyor - 懂球帝"
   }
 ]
