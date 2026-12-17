@@ -4658,5 +4658,89 @@
     "source": "sabah.com.tr",
     "url": "https://www.sabah.com.tr/yazarlar/salih-tuna/2026/12/16/yasasaydi-ne-derdi",
     "title": "Yaşasaydı ne derdi? - Sabah"
+  },
+  {
+    "id": "AUTO-a56fc33f446d",
+    "title": "Bingöl Üniversitesi'ndeki Cinsel Taciz Soruşturmasında Dosya YÖK'e Devrediliyor",
+    "title_en": "File Transferred to Council of Higher Education in Bingöl University Sexual Harassment Investigation",
+    "summary": "Bingöl Üniversitesi'nde bir öğrenciye yönelik cinsel taciz ve saldırı iddiasıyla yürütülen soruşturmada savcılık görevsizlik kararı vererek dosyanın YÖK tarafından yürütülmesi için rektörlüğe gönderilmesine karar verdi.",
+    "summary_en": "In the investigation into alleged sexual harassment and assault against a student at Bingöl University, the prosecutor's office issued a lack of jurisdiction decision, sending the file to the rectorate to be handled by the Higher Education Council.",
+    "date": "2026-11-24",
+    "area": "",
+    "district": "",
+    "province": "Bingöl",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı, cinsel taciz, kişiyi hürriyetinden yoksun kılma iddiası",
+    "legal_en": "Allegation of sexual assault, sexual harassment, deprivation of liberty",
+    "sources": [
+      {
+        "publisher": "ajansnews.com.tr",
+        "url": "https://ajansnews.com.tr/gundem/bingol-universitesindeki-taciz-sorusturmasinda-dosya-yoke-devrediliyor/"
+      }
+    ],
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/gundem/bingol-universitesindeki-taciz-sorusturmasinda-dosya-yoke-devrediliyor/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-17T11:47:45.946169+00:00"
+  },
+  {
+    "id": "REVIEW-49d23ca423c9",
+    "status": "review",
+    "reason": "The incident described took place in the United States and involves international figures, which falls outside the scope of Turkish public-interest news mapping.",
+    "source": "turkish.aawsat.com",
+    "url": "https://turkish.aawsat.com/d%C3%BCnya/5353574-melania-belgeselinin-y%C3%B6netmeni-donald-trump-filmi-haz%C4%B1rl%C4%B1%C4%9F%C4%B1nda",
+    "title": "Melania belgeselinin yönetmeni, Donald Trump filmi hazırlığında - Şarkul Avsat Türkçe"
+  },
+  {
+    "id": "REVIEW-a5f1d2e9bc22",
+    "status": "review",
+    "reason": "Incident occurred outside of Turkey (San Antonio, Texas, USA), and the prompt is tailored for a Turkish public-interest news map.",
+    "source": "hurriyet.com.tr",
+    "url": "https://www.hurriyet.com.tr/dunya/ofkeli-baba-ilkokulu-savas-alanina-cevirdi-cocuk-istismari-iddiasi-ortaligi-karistirdi-43413386",
+    "title": "Öfkeli baba ilkokulu savaş alanına çevirdi! Çocuk istismarı iddiası ortalığı karıştırdı - Hürriyet"
+  },
+  {
+    "id": "REVIEW-48d79df4ffef",
+    "status": "review",
+    "reason": "The article is about military visits, international meetings, and commemoration, not a public-interest crime incident fitting the map's categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/msb-pakistan-deniz-stratejik-kuvvetleri-komutani-bugun-turkiyeyi-ziyaret-edecek/",
+    "title": "MSB: Pakistan Deniz Stratejik Kuvvetleri Komutanı bugün Türkiye’yi ziyaret edecek - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-e797590911d2",
+    "status": "review",
+    "reason": "The article is an overview/roundup of artificial intelligence legal developments, regulatory updates, and court decisions in 2026 across various countries, rather than a specific verifiable crime incident report.",
+    "source": "bthaber.com",
+    "url": "https://bthaber.com/haberler/2026da-yapay-zeka-hukuku-yilin-gelismeleri-ve-2027-takvimi",
+    "title": "2026’da Yapay Zeka Hukuku: Yılın Gelişmeleri ve 2027 Takvimi - BTHaber"
+  },
+  {
+    "id": "REVIEW-91d00986bc8a",
+    "status": "review",
+    "reason": "Haber, İçişleri Bakanlığı'nın kamu hizmeti modellerini Türkiye geneline yayma çalışmasıyla ilgilidir ve herhangi bir adli olay içermemektedir.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/ciftci-yereldeki-basarili-hizmetleri-turkiye-geneline-yayiyoruz/",
+    "title": "Çiftçi: Yereldeki başarılı hizmetleri Türkiye geneline yayıyoruz - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-c382df69225b",
+    "status": "review",
+    "reason": "The article is a political statement about Human Rights Day and does not report a specific incident related to the monitored categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/kurtulmus-turkiye-olarak-insan-haklarinin-tavizsiz-savunucusu-olmaya-devam-edecegiz/",
+    "title": "Kurtulmuş: Türkiye olarak insan haklarının tavizsiz savunucusu olmaya devam edeceğiz - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-11e180c7ce65",
+    "status": "review",
+    "reason": "The text discusses a large-scale money laundering and organized crime investigation involving multiple individuals and distinct allegations, rather than a single focal public-interest incident suitable for a structured crime map entry.",
+    "source": "kibrispostasi.com",
+    "url": "https://www.kibrispostasi.com/c36-TURKIYE/n621948-turkiyede-kara-para-aklama-sorusturmasi-kktcye-tasti-arananlardan-biri-bulut-akacan",
+    "title": "Türkiye'de kara para aklama soruşturması KKTC'ye taştı: Arananlardan biri Bulut Akacan - Kıbrıs Postası"
   }
 ]
