@@ -4742,5 +4742,121 @@
     "source": "kibrispostasi.com",
     "url": "https://www.kibrispostasi.com/c36-TURKIYE/n621948-turkiyede-kara-para-aklama-sorusturmasi-kktcye-tasti-arananlardan-biri-bulut-akacan",
     "title": "Türkiye'de kara para aklama soruşturması KKTC'ye taştı: Arananlardan biri Bulut Akacan - Kıbrıs Postası"
+  },
+  {
+    "id": "AUTO-4c7106bcc6d3",
+    "title": "Şanlıurfa’da cinsel saldırı davasında karar açıklandı",
+    "title_en": "Court verdict announced in sexual assault case in Şanlıurfa",
+    "summary": "Şanlıurfa'nın Siverek ilçesinde bir kadının kaçırılarak cinsel saldırıya maruz bırakılmasına ilişkin açılan davada mahkeme, sanıklara hapis cezaları ve beraat kararları verdi.",
+    "summary_en": "In the trial regarding the abduction and sexual assault of a woman in Siverek, Şanlıurfa, the court handed down prison sentences and acquittals to the defendants.",
+    "date": "",
+    "area": "",
+    "district": "Siverek",
+    "province": "Şanlıurfa",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Nitelikli cinsel saldırı, kişiyi hürriyetinden yoksun kılma",
+    "legal_en": "Qualified sexual assault, deprivation of liberty",
+    "sources": [
+      {
+        "publisher": "urfadegisim.com.tr",
+        "url": "https://www.urfadegisim.com.tr/sanliurfada-kadina-cinsel-saldiri-davasinda-karar-sonuclandi/172401"
+      }
+    ],
+    "source": "urfadegisim.com.tr",
+    "url": "https://www.urfadegisim.com.tr/sanliurfada-kadina-cinsel-saldiri-davasinda-karar-sonuclandi/172401",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-19T10:53:25.543451+00:00"
+  },
+  {
+    "id": "REVIEW-3d97f7e2da9b",
+    "status": "review",
+    "reason": "The incident described took place outside of Turkey (in Memphis, USA) in the 1980s, and therefore falls outside the geographic scope of the Turkish public-interest news map.",
+    "source": "bbc.com",
+    "url": "https://www.bbc.com/turkce/articles/c6wy4y3vydxvo",
+    "title": "Justin Timberlake belgeselinde küçükken istismara uğradığını anlattı - BBC"
+  },
+  {
+    "id": "REVIEW-060a453221b2",
+    "status": "review",
+    "reason": "The article is about an economic and business event regarding trade and investment relations between Turkey and the UK following Brexit. It does not report a crime or public-interest incident falling into the required categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/brexit-sonrasi-ticari-dengeler-degisiyor-musiad-baskani-ozdemir-ingiltere-turk-ihracatcilari-icin-buyuk-firsatlar-barindiriyor/",
+    "title": "Brexit sonrası ticari dengeler değişiyor! MÜSİAD Başkanı Özdemir: İngiltere Türk ihracatçıları için büyük fırsatlar barındırıyor - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-7e63f90fac4b",
+    "status": "review",
+    "reason": "The article is about the General Assembly of the Grand National Assembly of Turkey (TBMM) discussing the 2027 Central Government Budget Law Proposal. It does not report on any public-interest incident such as violence, assault, or crime.",
+    "source": "urfadegisim.com.tr",
+    "url": "https://www.urfadegisim.com.tr/tbmmde-2027-butcesi-icin-kritik-karar/172374",
+    "title": "TBMM’de 2027 Bütçesi İçin Kritik Karar! - Urfa Değişim"
+  },
+  {
+    "id": "REVIEW-bbb548eabe56",
+    "status": "review",
+    "reason": "The article is about an art exhibition and cultural event, not a security incident, crime, or public-interest legal case fitting the requested categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/tuvale-yansiyan-cicekler-hunkar-kasrinda/",
+    "title": "Tuvale yansıyan çiçekler Hünkar Kasrı’nda - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-813d81ae060d",
+    "status": "review",
+    "reason": "The article is about a political meeting and signing of a memorandum of understanding between the speaker of the Turkish parliament and the speaker of the Somali parliament. It does not involve any incident related to violence, assault, abuse, or crime falling under the specified categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/kurtulmus-somali-meclis-baskani-nur-ile-mutabakat-zapti-imzaladi/",
+    "title": "Kurtulmuş, Somali Meclis Başkanı Nur ile mutabakat zaptı imzaladı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-e285e14be4d9",
+    "status": "review",
+    "reason": "The incident involves a drug trafficking and police operation (uysturucu operasyonu), which does not fall under the specific public-interest categories required for this mapping project (sexual assault, sexual harassment, domestic violence, femicide, child abuse).",
+    "source": "urfadegisim.com.tr",
+    "url": "https://www.urfadegisim.com.tr/uyusturucu-operasyonunda-binlerce-hap-ele-gecirildi/172376",
+    "title": "Uyuşturucu Operasyonunda Binlerce Hap Ele Geçirildi - Urfa Değişim"
+  },
+  {
+    "id": "REVIEW-78276be1bdba",
+    "status": "review",
+    "reason": "The article is about general market inspections and regulations regarding the 'domestic production' logo on price tags by the Ministry of Trade, not a specific criminal incident or public-interest safety violation map event.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/ticaret-bakanligi-sahada-denetimleri-sikilastirdi-raflardaki-yerli-uretim-logolari-mercek-altinda/",
+    "title": "Ticaret Bakanlığı sahada denetimleri sıkılaştırdı: Raflardaki yerli üretim logoları mercek altında - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-d8a7d3d1fac4",
+    "status": "review",
+    "reason": "The article is about weather forecasts and meteorological evaluations, not an incident falling under the specified categories.",
+    "source": "urfadegisim.com.tr",
+    "url": "https://www.urfadegisim.com.tr/bu-hafta-hava-durumu-ulke-genelinde-soguk-ve-yagisli-gececek/171993",
+    "title": "Bu hafta hava durumu ülke genelinde soğuk ve yağışlı geçecek - Urfa Değişim"
+  },
+  {
+    "id": "REVIEW-07641caf0f73",
+    "status": "review",
+    "reason": "The reported incident took place in the USA and involves a foreign jurisdiction, whereas the news map is for Turkish public-interest incidents.",
+    "source": "sabah.com.tr",
+    "url": "https://www.sabah.com.tr/trend/galeri/dunya/metanin-kirli-yuzu-ortaya-cikti-dolandiricilarla-ortaklik-kurdular-cocuk-istismari-iceren-yuzlerce-reklami-engellemediler",
+    "title": "Meta’nın kirli yüzü ortaya çıktı: Dolandırıcılarla ortaklık kurdular! Çocuk istismarı içeren yüzlerce reklamı engellemediler - Sabah"
+  },
+  {
+    "id": "REVIEW-d6a93271714e",
+    "status": "review",
+    "reason": "The article is about economic news and foreign trade statistics involving the Turkish Lira, not a public-interest crime or incident map event.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/turk-lirasiyla-dis-ticaret-hacmi-yuzde-139-artti-11-ayda-15-trilyon-liralik-sinir-asildi/",
+    "title": "Türk lirasıyla dış ticaret hacmi yüzde 13,9 arttı: 11 ayda 1,5 trilyon liralık sınır aşıldı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-4128e1161e5e",
+    "status": "review",
+    "reason": "The article is a sports news report about a football match and a press conference, containing no incidents related to public-interest crime categories such as violence, abuse, or harassment.",
+    "source": "urfadegisim.com.tr",
+    "url": "https://www.urfadegisim.com.tr/hasiden-net-mesaj-orban-satilmayacak/172375",
+    "title": "Hasi’den Net Mesaj: Orban Satılmayacak! - Urfa Değişim"
   }
 ]
