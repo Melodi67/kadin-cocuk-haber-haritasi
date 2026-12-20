@@ -4858,5 +4858,101 @@
     "source": "urfadegisim.com.tr",
     "url": "https://www.urfadegisim.com.tr/hasiden-net-mesaj-orban-satilmayacak/172375",
     "title": "Hasi’den Net Mesaj: Orban Satılmayacak! - Urfa Değişim"
+  },
+  {
+    "id": "AUTO-24170421f427",
+    "title": "Kocasının uyuşturarak cinsel istismara maruz bıraktığı kadın konuştu",
+    "title_en": "Woman speaks out after being drugged and sexually abused by her husband",
+    "summary": "İngiltere'de bir kadın, eşi tarafından yıllarca uyuşturularak cinsel istismar ve tecavüze uğradığını, eşinin bu anlara ait fotoğrafları internette paylaştığını ve diğer faillerin de mahkum edildiğini açıkladı.",
+    "summary_en": "A woman in the UK revealed she was drugged, sexually abused, and raped by her husband over the years, who shared photos online, leading to the conviction of multiple perpetrators.",
+    "date": "2024-07-04",
+    "area": "",
+    "district": "",
+    "province": "Swindon",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı, tecavüz, uyuşturucu madde verme ve özel hayatın gizliliğini ihlal",
+    "legal_en": "Sexual assault, rape, administering drugs, and privacy violations",
+    "sources": [
+      {
+        "publisher": "bbc.com",
+        "url": "https://www.bbc.com/turkce/articles/cw62pmznqrrno"
+      }
+    ],
+    "source": "bbc.com",
+    "url": "https://www.bbc.com/turkce/articles/cw62pmznqrrno",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-20T10:56:28.440788+00:00"
+  },
+  {
+    "id": "AUTO-4add81fff87f",
+    "title": "Aslıhan Sinem Çiçek davasında karar açıklandı",
+    "title_en": "Verdict reached in the Aslıhan Sinem Çiçek trial",
+    "summary": "İzmir'de genç bir kadının yaşamını yitirmesine ilişkin davada mahkeme, iki sanığa uyuşturucu temini, bilinçli taksirle ölüme neden olma ve yağma suçlarından hapis cezaları verirken bazı suçlamalardan beraat hükmetti.",
+    "summary_en": "In the trial regarding the death of a young woman in İzmir, the court sentenced two defendants to prison for drug supply, causing death by conscious negligence, and robbery, while acquitting them of some charges.",
+    "date": "2022-07-26",
+    "area": "",
+    "district": "Bayraklı",
+    "province": "İzmir",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Bilinçli taksirle ölüme neden olma, uyuşturucu temin etme, yağma, cinsel saldırıya teşebbüs",
+    "legal_en": "Causing death by conscious negligence, supplying drugs, robbery, attempted sexual assault",
+    "sources": [
+      {
+        "publisher": "cumhuriyet.com.tr",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/aslihan-sinem-cicek-in-olumune-iliskin-davada-karar-agir-suclamalara-beraat-2564014"
+      }
+    ],
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/aslihan-sinem-cicek-in-olumune-iliskin-davada-karar-agir-suclamalara-beraat-2564014",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-20T10:56:28.440835+00:00"
+  },
+  {
+    "id": "REVIEW-39cc2959c5eb",
+    "status": "review",
+    "reason": "The article is an economic and business news report about the Istanbul Chamber of Commerce (İTO) president's statements on economic strategy, inflation, and market conditions for 2027. It does not describe a public-interest crime incident such as violence, abuse, or assault.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/ito-baskani-sekib-avdagicten-2027-icin-stratejik-cagri-turkiye-uc-temel-donusumu-eszamanli-gerceklestirmeli/",
+    "title": "İTO Başkanı Şekib Avdagiç’ten 2027 için stratejik çağrı: Türkiye üç temel dönüşümü eşzamanlı gerçekleştirmeli - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-3a80740b2669",
+    "status": "review",
+    "reason": "The article is about a football referee appointment and contains no news related to public-interest incidents such as violence, crime, or abuse.",
+    "source": "urfadegisim.com.tr",
+    "url": "https://www.urfadegisim.com.tr/fenerbahce-trabzonspor-derbisinin-hakemi-belli-oldu/171762",
+    "title": "Fenerbahçe-Trabzonspor derbisinin hakemi belli oldu! - Urfa Değişim"
+  },
+  {
+    "id": "REVIEW-c1e3b3a9e68e",
+    "status": "review",
+    "reason": "The article discusses a documentary about women in the cinema and television sector and systemic issues like inequality, but it does not report on a specific, verifiable criminal incident or legal case.",
+    "source": "gazetekadikoy.com.tr",
+    "url": "https://www.gazetekadikoy.com.tr/yasam/kameranin-arkasinda-kadin-olmak",
+    "title": "Kameranın arkasında kadın olmak| Haberler - Gazete Kadıköy"
+  },
+  {
+    "id": "REVIEW-c0b6658d9246",
+    "status": "review",
+    "reason": "Historical event from 1974 based on press reports and allegations, lacking current actionable Turkish jurisdiction or specific verifiable single-incident judicial records for mapping.",
+    "source": "mansethaber.com",
+    "url": "https://mansethaber.com/news/dialogos-eoka-uyelerinin-1974te-kibrisli-turk-kadin-ve-cocuklara-yonelik-cinsel-saldirilarini-yazdi",
+    "title": "Dialogos, EOKA üyelerinin 1974'te Kıbrıslı Türk kadın ve çocuklara yönelik cinsel saldırılarını yazdı - Manşet Haber"
+  },
+  {
+    "id": "REVIEW-7eb4d606682d",
+    "status": "review",
+    "reason": "The article is about economic financing and earthquake resilience projects for university hospitals, not a public-interest crime incident report.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bakan-simsekten-uygun-kosullu-dis-finansman-mesaji-2026da-saglanan-kaynak-163-milyar-dolari-asti/",
+    "title": "Bakan Şimşek’ten uygun koşullu dış finansman mesajı: 2026’da sağlanan kaynak 16,3 milyar doları aştı - Adliye Haber"
   }
 ]
