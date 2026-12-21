@@ -4954,5 +4954,73 @@
     "source": "adliyehaber.com.tr",
     "url": "https://www.adliyehaber.com.tr/bakan-simsekten-uygun-kosullu-dis-finansman-mesaji-2026da-saglanan-kaynak-163-milyar-dolari-asti/",
     "title": "Bakan Şimşek’ten uygun koşullu dış finansman mesajı: 2026’da sağlanan kaynak 16,3 milyar doları aştı - Adliye Haber"
+  },
+  {
+    "id": "AUTO-26c0f13891cb",
+    "title": "Ukrayna'da Ekonomik Sıkıntılar Nedeniyle Çocuk İstismarı Vakası",
+    "title_en": "Child Abuse Case Due to Economic Hardships in Ukraine",
+    "summary": "Ukrayna'nın Hmelnitski kentinde, ekonomik sıkıntılar yaşadığını belirten bir kadın, çocuklarını cinsel istismar içerikleri üretmeye zorladığı iddiasıyla polis tarafından gözaltına alındı.",
+    "summary_en": "In Khmelnytskyi, Ukraine, a woman claiming economic hardships was detained by police on allegations of forcing her children to produce sexual abuse content.",
+    "date": "",
+    "area": "",
+    "district": "",
+    "province": "Khmelnytskyi",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı ve müstehcen içerik üretimi",
+    "legal_en": "Child sexual abuse and production of obscene content",
+    "sources": [
+      {
+        "publisher": "sozcu.com.tr",
+        "url": "https://www.sozcu.com.tr/savasin-vurdugu-ukrayna-da-cocuklar-istismar-aglarinin-hedefinde-p392321"
+      }
+    ],
+    "source": "sozcu.com.tr",
+    "url": "https://www.sozcu.com.tr/savasin-vurdugu-ukrayna-da-cocuklar-istismar-aglarinin-hedefinde-p392321",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-21T13:13:50.734733+00:00"
+  },
+  {
+    "id": "REVIEW-545b1a67552a",
+    "status": "review",
+    "reason": "Genel istatistiki veriler ve araştırma sonuçları içermekte olup, somut ve tekil bir olay raporlamamaktadır.",
+    "source": "bagimsiz.com",
+    "url": "https://www.bagimsiz.com/guney-kibrista-kadinlarin-yuzde-399u-is-yerinde-taciz-magduru",
+    "title": "Güney Kıbrıs’ta kadınların yüzde 39,9’u iş yerinde taciz mağduru - Bağımsız Gazete"
+  },
+  {
+    "id": "REVIEW-bfe1a96cb797",
+    "status": "review",
+    "reason": "The article is a weather warning issued by the Ministry of Interior regarding storms and snow, and does not contain any incident related to the required categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bakanliktan-firtina-ve-kar-uyarisi/",
+    "title": "Bakanlıktan fırtına ve kar uyarısı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-46eaa01245fd",
+    "status": "review",
+    "reason": "The text discusses a denial of disinformation regarding a foreign military airstrike and does not report a domestic public-interest incident such as violence, assault, or abuse.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/dmmsomalinin-baydhabo-sehrinde-hava-saldirisi-duzenlendigi-iddialari-gercegi-yansitmiyor/",
+    "title": "DMM:Somali’nin Baydhabo şehrinde hava saldırısı düzenlendiği iddiaları gerçeği yansıtmıyor - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-d0f2c8a8e9b8",
+    "status": "review",
+    "reason": "Olay ABD'de gerçekleşmiştir ve Türkiye ile ilgisi bulunmamaktadır.",
+    "source": "patronlardunyasi.com",
+    "url": "https://www.patronlardunyasi.com/metaya-abdde-dolandiricilik-ve-cocuk-istismari-suclamasi-yuzunden-dava-acildi",
+    "title": "Meta'ya ABD'de dolandırıcılık ve çocuk istismarı suçlaması yüzünden dava açıldı - Patronlar Dünyası"
+  },
+  {
+    "id": "REVIEW-d73b1a95cca1",
+    "status": "review",
+    "reason": "The article is a political speech by a party leader criticizing government policies, the economy, and making political commentary. It does not report a specific criminal incident related to the required categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/agiralioglu-2002den-bu-yana-durumu-duzelenler-ocalan-ve-foncular/",
+    "title": "Ağıralioğlu: 2002’den bu yana durumu düzelenler Öcalan ve foncular! - Adliye Haber"
   }
 ]
