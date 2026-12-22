@@ -5022,5 +5022,129 @@
     "source": "adliyehaber.com.tr",
     "url": "https://www.adliyehaber.com.tr/agiralioglu-2002den-bu-yana-durumu-duzelenler-ocalan-ve-foncular/",
     "title": "Ağıralioğlu: 2002’den bu yana durumu düzelenler Öcalan ve foncular! - Adliye Haber"
+  },
+  {
+    "id": "AUTO-836fd4acd5ed",
+    "title": "Beyoğlu'nda Cinsel Saldırı İddiasına 2 Tutuklama",
+    "title_en": "2 Arrests for Alleged Sexual Assault in Beyoğlu",
+    "summary": "İstanbul Beyoğlu'nda bir kadına cinsel saldırıda bulunulduğu iddiasıyla sosyal medyadaki görüntüler üzerine gözaltına alınan 2 şüpheli tutuklandı.",
+    "summary_en": "2 suspects detained over footage of an alleged sexual assault against a woman in Beyoğlu, Istanbul, have been arrested.",
+    "date": "2026-12-21",
+    "area": "",
+    "district": "Beyoğlu",
+    "province": "İstanbul",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı iddiası, tutuklama",
+    "legal_en": "Alleged sexual assault, arrest",
+    "sources": [
+      {
+        "publisher": "hurriyet.com.tr",
+        "url": "https://www.hurriyet.com.tr/yerel-haberler/istanbul/beyoglunda-cinsel-saldiri-iddiasina-2-tutuklam-43422138"
+      }
+    ],
+    "source": "hurriyet.com.tr",
+    "url": "https://www.hurriyet.com.tr/yerel-haberler/istanbul/beyoglunda-cinsel-saldiri-iddiasina-2-tutuklam-43422138",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-22T12:50:02.363859+00:00"
+  },
+  {
+    "id": "AUTO-4cbd46825222",
+    "title": "Taksim'de Cinsel Saldırı Olayına 2 Tutuklama",
+    "title_en": "2 Arrested for Sexual Assault in Taksim",
+    "summary": "Taksim Meydanı'nda bir kadına cinsel saldırıda bulunduğu ve olayı görüntülediği tespit edilen iki şüpheli, polisin çalışmasıyla aynı gün yakalanarak sevk edildikleri mahkemece tutuklandı.",
+    "summary_en": "Two suspects identified for sexually assaulting a woman in Taksim Square and recording the incident were arrested by court order after being detained the same day.",
+    "date": "2026-12-20",
+    "area": "Taksim",
+    "district": "Beyoğlu",
+    "province": "İstanbul",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı suçu nedeniyle 2 şüpheli tutuklandı.",
+    "legal_en": "2 suspects arrested for sexual assault.",
+    "sources": [
+      {
+        "publisher": "egedesonsoz.com",
+        "url": "https://www.egedesonsoz.com/kadina-cinsel-saldiri-2-tutuklama"
+      }
+    ],
+    "source": "egedesonsoz.com",
+    "url": "https://www.egedesonsoz.com/kadina-cinsel-saldiri-2-tutuklama",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-22T12:50:02.363908+00:00"
+  },
+  {
+    "id": "AUTO-60f6a44499c8",
+    "title": "Beyoğlu'nda cinsel saldırı iddiasıyla gözaltına alınan 2 şüpheli tutuklandı",
+    "title_en": "2 suspects detained over alleged sexual assault in Beyoğlu arrested",
+    "summary": "İstanbul Beyoğlu'nda bir kadına yönelik cinsel saldırı iddiasına ilişkin sanal medyadaki görüntüler üzerine başlatılan soruşturmada gözaltına alınan 2 şüpheli mahkemece tutuklandı.",
+    "summary_en": "Two suspects detained following an investigation into social media footage regarding an alleged sexual assault against a woman in Beyoğlu, Istanbul, have been arrested by the court.",
+    "date": "2026-12-20",
+    "area": "",
+    "district": "Beyoğlu",
+    "province": "İstanbul",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı, tutuklama",
+    "legal_en": "Sexual assault, arrest",
+    "sources": [
+      {
+        "publisher": "nirvanahaber.com",
+        "url": "https://nirvanahaber.com/haber/beyoglu-nda-bir-kadina-cinsel-saldiri-iddiasiyla-gozaltina-alinan-2-supheli-tutuklandi"
+      }
+    ],
+    "source": "nirvanahaber.com",
+    "url": "https://nirvanahaber.com/haber/beyoglu-nda-bir-kadina-cinsel-saldiri-iddiasiyla-gozaltina-alinan-2-supheli-tutuklandi",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-22T12:50:02.363930+00:00"
+  },
+  {
+    "id": "REVIEW-138c37ab0345",
+    "status": "review",
+    "reason": "The article is about a diplomatic official attending a regional security panel in Sofia and does not report on any public-interest crime incident such as violence, assault, or abuse.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bozay-sofyada-bolgesel-guvenlik-paneline-katildi/",
+    "title": "Bozay, Sofya’da bölgesel güvenlik paneline katıldı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-16c78891e391",
+    "status": "review",
+    "reason": "The article is about the introduction and development of a domestic brain chip (neural implant) by the Ministry of Industry and Technology, not a public-interest crime or violence incident.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bakan-kacir-yerli-beyin-cipini-tanitti/",
+    "title": "Bakan Kacır yerli beyin çipini tanıttı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-2bae8ad10695",
+    "status": "review",
+    "reason": "Haber, Adalet Bakanı'nın Anayasa Mahkemesi Başkanlığına seçilen bir kişiyi tebrik etmesini konu almaktadır. Şiddet, taciz veya suça ilişkin bir olay içermemektedir.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/bakan-gurlek-inceyi-tebrik-etti/",
+    "title": "Bakan Gürlek, İnce’yi tebrik etti - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-595e02005c02",
+    "status": "review",
+    "reason": "The text describes a criminal investigation, organized crime, and illegal medical procedures, but does not report a specific violent crime incident such as femicide, sexual assault, domestic violence, or child abuse that fits the mapping criteria for individual street-level or domestic incidents.",
+    "source": "nirvanahaber.com",
+    "url": "https://nirvanahaber.com/haber/yasa-disi-cinsiyet-degisikligi-islemlerine-iliskin-sorusturmada-yeni-detay",
+    "title": "Cinsiyet ameliyatı soruşturmasında çarpıcı detay: \"Türkiye'nin nabzını ben yönetiyorum\" - Nirvana Haber"
+  },
+  {
+    "id": "REVIEW-f8563b3c5b9a",
+    "status": "review",
+    "reason": "The article summarizes multiple unrelated cold case investigations across different provinces and years announced by the Minister of Justice, rather than describing a single, specific new incident report suitable for individual mapping.",
+    "source": "ntv.com.tr",
+    "url": "https://www.ntv.com.tr/turkiye/4-faili-mechul-cinayet-aydinlatildi-1755358",
+    "title": "4 faili meçhul dosya aydınlatıldı - NTV Haber"
   }
 ]
