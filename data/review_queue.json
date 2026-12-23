@@ -5146,5 +5146,29 @@
     "source": "ntv.com.tr",
     "url": "https://www.ntv.com.tr/turkiye/4-faili-mechul-cinayet-aydinlatildi-1755358",
     "title": "4 faili meçhul dosya aydınlatıldı - NTV Haber"
+  },
+  {
+    "id": "REVIEW-599ae0ad55ab",
+    "status": "review",
+    "reason": "The article is about military visits and official diplomatic meetings, not a public-interest crime or incident falling within the specified categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/msb-turk-hava-kuvvetleri-komutani-dalkiran-katari-ziyaret-edecek/",
+    "title": "MSB: Türk Hava Kuvvetleri Komutanı Dalkıran Katar’ı ziyaret edecek - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-63fda3458c4d",
+    "status": "review",
+    "reason": "The article is a weather warning issued by the governorate regarding strong winds and potential risks, not a crime or public-interest incident meeting the criteria.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/valilikten-istanbul-a-hafta-sonu-uyarisi-kuvvetli-ruzgar-geliyor-2566081",
+    "title": "Valilikten İstanbul'a hafta sonu uyarısı: Kuvvetli rüzgar geliyor! - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-960729f0cf2e",
+    "status": "review",
+    "reason": "The incident described took place globally (US, UK, and Europe) on digital platforms and has no direct local jurisdiction or impact within Turkey.",
+    "source": "donanimhaber.com",
+    "url": "https://www.donanimhaber.com/meta-cocuk-istismari-iceriklerinin-reklamini-yapti--214287",
+    "title": "Meta'nın platformlarında çocuk istismarı içeren reklamlar gösterildiği ortaya çıktı - DonanımHaber"
   }
 ]
