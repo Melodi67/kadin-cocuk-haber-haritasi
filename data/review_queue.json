@@ -5170,5 +5170,189 @@
     "source": "donanimhaber.com",
     "url": "https://www.donanimhaber.com/meta-cocuk-istismari-iceriklerinin-reklamini-yapti--214287",
     "title": "Meta'nın platformlarında çocuk istismarı içeren reklamlar gösterildiği ortaya çıktı - DonanımHaber"
+  },
+  {
+    "id": "AUTO-49c75b7be6a6",
+    "title": "Diyarbakır'da Medresede Çocuk İstismarı Tutuklaması",
+    "title_en": "Child Abuse Arrest at a Madrasah in Diyarbakır",
+    "summary": "Diyarbakır'ın Dicle ilçesindeki bir medresede bir çocuğun istismara uğramasıyla ilgili yürütülen soruşturmada bir şüpheli tutuklandı. Valilik, yapının ruhsatsız olduğunu ve mühürlendiğini bildirdi.",
+    "summary_en": "A suspect was arrested regarding the child abuse incident at a madrasah in Diyarbakır's Dicle district. The governor's office stated that the structure was unlicensed and sealed.",
+    "date": "2026-09-01",
+    "area": "",
+    "district": "Dicle",
+    "province": "Diyarbakır",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı",
+    "legal_en": "Child sexual abuse",
+    "sources": [
+      {
+        "publisher": "haber.sol.org.tr",
+        "url": "https://haber.sol.org.tr/haber/10-yildir-goz-yumulan-medresede-cocuk-istismari-valilik-ruhsatsiz-diye-denetlemedik-dedi"
+      }
+    ],
+    "source": "haber.sol.org.tr",
+    "url": "https://haber.sol.org.tr/haber/10-yildir-goz-yumulan-medresede-cocuk-istismari-valilik-ruhsatsiz-diye-denetlemedik-dedi",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-24T12:37:39.382114+00:00"
+  },
+  {
+    "id": "AUTO-e3c2bb6b0ef1",
+    "title": "Öğrenciye cinsel istismardan hapis cezası alan öğretmene tutuklama yok",
+    "title_en": "Teacher sentenced to prison for child sexual abuse remains unarrested",
+    "summary": "Mahkeme, öğrencileri cinsel istismardan yargılanan bir öğretmene 26 yıl 6 ay hapis cezası verdi; ancak sanık tutuklanmayarak yurt dışına çıkış yasağıyla serbest bırakıldı.",
+    "summary_en": "A court sentenced a teacher to over 26 years in prison for child sexual abuse against students, but did not arrest him, imposing a travel ban instead.",
+    "date": "2026-11-27",
+    "area": "",
+    "district": "Küçükçekmece",
+    "province": "İstanbul",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı",
+    "legal_en": "Child sexual abuse",
+    "sources": [
+      {
+        "publisher": "bianet.org",
+        "url": "https://bianet.org/haber/alti-ogrenciyi-istismardan-26-yil-6-ay-ceza-alan-ogretmen-y-k-ya-tutuklama-yok-326593"
+      }
+    ],
+    "source": "bianet.org",
+    "url": "https://bianet.org/haber/alti-ogrenciyi-istismardan-26-yil-6-ay-ceza-alan-ogretmen-y-k-ya-tutuklama-yok-326593",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-24T12:37:39.382147+00:00"
+  },
+  {
+    "id": "AUTO-3db3a0272f8c",
+    "title": "Burdur'da Cinsel Saldırı Girişimi ve Silahlı Yaralama Davasında İlk Duruşma Görüldü",
+    "title_en": "First Hearing Held in Burdur Sexual Assault Attempt and Armed Injury Case",
+    "summary": "Burdur'da cinsel saldırı girişimine direndiği için başından vurulan mağdurun olayında yargılama başladı. Sanık tutuklu yargılanırken, mağdur felç kaldı.",
+    "summary_en": "Trial began in Burdur where a victim was shot in the head after resisting a sexual assault attempt, leaving the victim paralyzed while the suspect stands trial.",
+    "date": "2026-05-08",
+    "area": "",
+    "district": "",
+    "province": "Burdur",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı girişimi, kasten öldürmeye teşebbüs, silahla yaralama",
+    "legal_en": "Attempted sexual assault, attempted murder, armed assault",
+    "sources": [
+      {
+        "publisher": "turkiyegazetesi.com.tr",
+        "url": "https://www.turkiyegazetesi.com.tr/3-sayfa/cinsel-saldiri-girisimine-direndi-basindan-vurulup-felc-kaldi-ilk-durusmada-carpici-i-1837689"
+      }
+    ],
+    "source": "turkiyegazetesi.com.tr",
+    "url": "https://www.turkiyegazetesi.com.tr/3-sayfa/cinsel-saldiri-girisimine-direndi-basindan-vurulup-felc-kaldi-ilk-durusmada-carpici-i-1837689",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-24T12:37:39.382161+00:00"
+  },
+  {
+    "id": "AUTO-8fe766710dc8",
+    "title": "Beyoğlu'nda kadına cinsel saldırı iddiasıyla gözaltına alınan 2 şüpheli tutuklandı",
+    "title_en": "Two suspects arrested in Beyoğlu over alleged sexual assault against a woman",
+    "summary": "İstanbul Beyoğlu'nda bir kadına yönelik cinsel saldırı iddiasıyla ilgili sosyal medyada paylaşılan görüntüler üzerine gözaltına alınan 2 şüpheli, çıkarıldıkları mahkemece tutuklandı.",
+    "summary_en": "Two suspects detained over footage shared on social media regarding an alleged sexual assault against a woman in Istanbul's Beyoğlu district have been arrested by the court.",
+    "date": "2025-12-20",
+    "area": "",
+    "district": "Beyoğlu",
+    "province": "İstanbul",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı suçu iddiasıyla gözaltına alınan şüpheliler tutuklandı",
+    "legal_en": "Suspects detained on charges of sexual assault were arrested",
+    "sources": [
+      {
+        "publisher": "yeniakit.com.tr",
+        "url": "https://www.yeniakit.com.tr/haber/beyoglunda-kadinlari-taciz-etmislerdi-suc-kaydi-kabarik-iki-sapik-tutuklandi-2040185.html"
+      }
+    ],
+    "source": "yeniakit.com.tr",
+    "url": "https://www.yeniakit.com.tr/haber/beyoglunda-kadinlari-taciz-etmislerdi-suc-kaydi-kabarik-iki-sapik-tutuklandi-2040185.html",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-24T12:37:39.382174+00:00"
+  },
+  {
+    "id": "REVIEW-7403dc3cfc2c",
+    "status": "review",
+    "reason": "Olay Türkiye sınırları dışında (İspanya) gerçekleşmiştir.",
+    "source": "beinsports.com.tr",
+    "url": "https://beinsports.com.tr/haber/luis-rubialesin-cinsel-saldiri-cezasi-onandi",
+    "title": "Luis Rubiales in cinsel saldırı cezası onandı - beinsports.com.tr"
+  },
+  {
+    "id": "REVIEW-a7e98ed55dbb",
+    "status": "review",
+    "reason": "Bu metin YÖK başkanının valilik ziyaretine ilişkin resmi bir protokol haberidir. Herhangi bir suç veya olay içermemektedir.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/ozvar-kutahya-valisi-cakiri-ziyaret-etti/",
+    "title": "Özvar, Kütahya Valisi Çakır’ı ziyaret etti - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-aa393ff5b531",
+    "status": "review",
+    "reason": "The article discusses a policy decision and ban by the US Senate on sexual relationships with employees, rather than a specific verifiable localized criminal incident in Turkey or globally requiring map tracking.",
+    "source": "ntv.com.tr",
+    "url": "https://www.ntv.com.tr/dunya/skandallarin-ardindan-abd-senatosundan-cinsel-iliski-yasagi-1756595",
+    "title": "Skandalların ardından, ABD Senatosu'ndan cinsel ilişki yasağı - NTV Haber"
+  },
+  {
+    "id": "REVIEW-319aa53d4e4b",
+    "status": "review",
+    "reason": "The incident occurred outside of Turkey (Spain), so it is not relevant to a Turkish public-interest news map focused on Turkey.",
+    "source": "cumhuriyet.com.tr",
+    "url": "https://www.cumhuriyet.com.tr/spor/jennifer-hermoso-ya-cinsel-saldirida-bulunmustu-luis-rubiales-in-cezasina-onama-karari-2567284",
+    "title": "Jennifer Hermoso'ya cinsel saldırıda bulunmuştu: Luis Rubiales'in cezasına onama kararı! - Cumhuriyet"
+  },
+  {
+    "id": "REVIEW-05f7329a237b",
+    "status": "review",
+    "reason": "The incident described took place in the United States Senate, outside of Turkey, and does not involve Turkish jurisdiction or public interest relevant to Turkey's geography.",
+    "source": "turkish.aawsat.com",
+    "url": "https://turkish.aawsat.com/d%C3%BCnya/5355172-abd-senatosu-senat%C3%B6rlerle-%C3%A7al%C4%B1%C5%9Fanlar%C4%B1-aras%C4%B1ndaki-cinsel-ili%C5%9Fkileri-yasaklad%C4%B1",
+    "title": "ABD Senatosu, senatörlerle çalışanları arasındaki cinsel ilişkileri yasakladı - Şarkul Avsat Türkçe"
+  },
+  {
+    "id": "REVIEW-e6b34454c24d",
+    "status": "review",
+    "reason": "Genel operasyon haberi olup, haritalama için tekil ve spesifik bir olay içermemektedir.",
+    "source": "haber.tr",
+    "url": "https://www.haber.tr/canakkalede-92-aranan-sahis-yakalandi-19u-tutuklandi",
+    "title": "Çanakkale'de 92 aranan şahıs yakalandı, 19'u tutuklandı - Haber TR"
+  },
+  {
+    "id": "REVIEW-286860100989",
+    "status": "review",
+    "reason": "Genel güvenlik operasyonları ve çeşitli suçlardan aranan kişilerin yakalanmasına dair genel bir toplu asayiş haberidir, belirli bir münferit olayı ele almamaktadır.",
+    "source": "pembepusula.org",
+    "url": "https://www.pembepusula.org/canakkalede-cesitli-suclardan-aranan-19-supheli-tutuklandi/665553",
+    "title": "Çanakkale’de çeşitli suçlardan aranan 19 şüpheli tutuklandı - Pembe Pusula"
+  },
+  {
+    "id": "REVIEW-2dff802b70e2",
+    "status": "review",
+    "reason": "Genel asayiş operasyonları ve toplu aranan şüpheli yakalama haberidir; belirli tekil bir olay veya dava detayları içermemektedir.",
+    "source": "yerkoyhabergazetesi.com",
+    "url": "https://yerkoyhabergazetesi.com/canakkalede-aranan-92-supheliden-19u-tutuklandi",
+    "title": "Çanakkale’de aranan 92 şüpheli yakalandı, 19 kişi cezaevine gönderildi - Yerköy Haber Gazetesi"
+  },
+  {
+    "id": "REVIEW-708f95430311",
+    "status": "review",
+    "reason": "The incident is related to municipal corruption and irregularities, which does not fall under public-interest crime categories such as gender-based violence, child abuse, or assault.",
+    "source": "yorumla.net",
+    "url": "https://www.yorumla.net/gundem/cukurova-belediyesi-sorusturmasinda-ikinci-dalgada-iki-tutuklama/144788",
+    "title": "Çukurova Belediyesi Soruşturmasında İkinci Dalgada İki Tutuklama - Yorumla.Net"
   }
 ]
