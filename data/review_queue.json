@@ -5354,5 +5354,101 @@
     "source": "yorumla.net",
     "url": "https://www.yorumla.net/gundem/cukurova-belediyesi-sorusturmasinda-ikinci-dalgada-iki-tutuklama/144788",
     "title": "Çukurova Belediyesi Soruşturmasında İkinci Dalgada İki Tutuklama - Yorumla.Net"
+  },
+  {
+    "id": "AUTO-0e07c6547e58",
+    "title": "Sancaktepe’de Çocuğa Cinsel İstismar İddiasıyla Dava",
+    "title_en": "Trial Opened Over Alleged Child Sexual Abuse in Sancaktepe",
+    "summary": "İstanbul Sancaktepe'de bir iş yerinde kız çocuğuna cinsel istismarda bulunduğu iddia edilen şüphelinin yargılanmasına ağır ceza mahkemesinde devam ediliyor.",
+    "summary_en": "The trial of a suspect accused of sexually abusing a child at a workplace in Sancaktepe, Istanbul, is ongoing in a heavy penal court.",
+    "date": "",
+    "area": "",
+    "district": "Sancaktepe",
+    "province": "İstanbul",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı",
+    "legal_en": "Child sexual abuse",
+    "sources": [
+      {
+        "publisher": "adliyehaber.com.tr",
+        "url": "https://www.adliyehaber.com.tr/sancaktepede-cig-kofte-dukkaninda-cocuga-cinsel-istismar-iddiasi-ilhami-ozakin-agir-cezada-yargilaniyor/"
+      }
+    ],
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/sancaktepede-cig-kofte-dukkaninda-cocuga-cinsel-istismar-iddiasi-ilhami-ozakin-agir-cezada-yargilaniyor/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-25T12:23:29.658633+00:00"
+  },
+  {
+    "id": "AUTO-39ac0ffa035d",
+    "title": "İki Çocuğa Cinsel İstismar Davasında Karar Bozuldu",
+    "title_en": "Ruling Overturned in Child Sexual Abuse Case Involving Two Children",
+    "summary": "İstanbul Sancaktepe'de 2017 yılında iki çocuğa yönelik cinsel istismar, taciz ve kişiyi hürriyetinden yoksun kılma suçlamalarıyla açılan davada, istinaf mahkemesi eksik ceza tayini gerekçesiyle kararı bozdu. Sanık hakkında yakalama emrinin infazı bekleniyor.",
+    "summary_en": "In a trial regarding accusations of sexual abuse, harassment, and deprivation of liberty against two children in Istanbul in 2017, the appellate court overturned the verdict due to insufficient sentencing. Execution of an arrest warrant for the suspect is awaited.",
+    "date": "2017-04-04",
+    "area": "",
+    "district": "Sancaktepe",
+    "province": "İstanbul",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı, cinsel taciz, kişiyi hürriyetinden yoksun kılma",
+    "legal_en": "Child sexual abuse, sexual harassment, deprivation of liberty",
+    "sources": [
+      {
+        "publisher": "adliyehaber.com.tr",
+        "url": "https://www.adliyehaber.com.tr/iki-cocuga-cinsel-istismar-iddiasiyla-yargilanan-hamit-sultangul-hakkindaki-karar-bozuldu-yakalama-emrinin-infazi-bekleniyor/"
+      }
+    ],
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/iki-cocuga-cinsel-istismar-iddiasiyla-yargilanan-hamit-sultangul-hakkindaki-karar-bozuldu-yakalama-emrinin-infazi-bekleniyor/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-25T12:23:29.658670+00:00"
+  },
+  {
+    "id": "REVIEW-4ae2d2d90d5c",
+    "status": "review",
+    "reason": "Haber, siyasi bir liderin İsmet İnönü'yü anma mesajını içermektedir; şiddet veya suç unsuru barındırmamaktadır.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/ozel-cumhuriyetimize-sonuna-kadar-sahip-cikacagiz/",
+    "title": "Özel: Cumhuriyetimize sonuna kadar sahip çıkacağız - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-93057eeaae3c",
+    "status": "review",
+    "reason": "The article is about a political meeting regarding the Turkish Investment Fund and does not report on a crime or incident relevant to the news map categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/yilmaz-fon-ortak-kalkinma-hedeflerimize-onemli-katkilar-sunacak/",
+    "title": "Yılmaz: Fon, ortak kalkınma hedeflerimize önemli katkılar sunacak - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-17643ac2aa2b",
+    "status": "review",
+    "reason": "The article is about an anniversary message from the Ministry of Energy and Natural Resources and does not report on a crime or incident matching the required categories.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/enerji-ve-tabii-kaynaklar-bakanligindan-kurulus-yil-donumu-mesaji/",
+    "title": "Enerji ve Tabii Kaynaklar Bakanlığından kuruluş yıl dönümü mesajı - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-12503399b30d",
+    "status": "review",
+    "reason": "The text is an opinion piece and news commentary discussing general child online safety, legal regulations, and expert opinions on social media platforms, rather than reporting a specific criminal incident.",
+    "source": "sabah.com.tr",
+    "url": "https://www.sabah.com.tr/yasam/cocuk-istismari-riski-ortadayken-sosyal-medya-devleri-neyi-bekliyor-uzman-isim-sabaha-acikladi-ciddi-yaptirimlar-uygulanmali-7728859",
+    "title": "Çocuk istismarı riski ortadayken sosyal medya devleri neyi bekliyor? Uzman isim SABAH'a açıkladı: Ciddi yaptırımlar uygulanmalı - Sabah"
+  },
+  {
+    "id": "REVIEW-b8413a49cd91",
+    "status": "review",
+    "reason": "The article is about a university student's ceramic design being exhibited at an international fair and winning an award, which is unrelated to incidents of violence, abuse, or public interest security events.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/stajda-tasarladigi-seramikler-italyada-vitrine-cikti/",
+    "title": "Stajda tasarladığı seramikler İtalya’da vitrine çıktı - Adliye Haber"
   }
 ]
