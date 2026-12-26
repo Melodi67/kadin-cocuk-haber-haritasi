@@ -5450,5 +5450,85 @@
     "source": "adliyehaber.com.tr",
     "url": "https://www.adliyehaber.com.tr/stajda-tasarladigi-seramikler-italyada-vitrine-cikti/",
     "title": "Stajda tasarladığı seramikler İtalya’da vitrine çıktı - Adliye Haber"
+  },
+  {
+    "id": "AUTO-5f8522e93e51",
+    "title": "Ağrı'da okulda cinsel saldırı iddiası: Öğretmene baskı yapıldığı öne sürüldü",
+    "title_en": "Allegation of sexual assault at a school in Ağrı: Claims of pressure on teacher",
+    "summary": "Ağrı'nın Tutak ilçesindeki bir ortaokulda kurs kapsamında bulunan kadın öğretmen, bir personel tarafından cinsel saldırıya uğradığı iddiasıyla şikayetçi oldu. Sendika, okul müdürünün şikayetçi olunmaması için baskı yaptığını öne sürdü.",
+    "summary_en": "A female teacher at a secondary school in Tutak district of Ağrı was allegedly sexually assaulted by a staff member. A union claimed that the school principal pressured the teacher not to file a complaint.",
+    "date": "2026-12-19",
+    "area": "",
+    "district": "Tutak",
+    "province": "Ağrı",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı iddiası, görevi kötüye kullanma ve baskı iddiaları",
+    "legal_en": "Allegation of sexual assault and pressure",
+    "sources": [
+      {
+        "publisher": "haber.sol.org.tr",
+        "url": "https://haber.sol.org.tr/haber/agrida-okulda-cinsel-saldiri-iddiasi-ogretmene-sikayetci-olmamasi-icin-baski-mi-yapildi"
+      }
+    ],
+    "source": "haber.sol.org.tr",
+    "url": "https://haber.sol.org.tr/haber/agrida-okulda-cinsel-saldiri-iddiasi-ogretmene-sikayetci-olmamasi-icin-baski-mi-yapildi",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-26T11:47:20.843835+00:00"
+  },
+  {
+    "id": "AUTO-ec6f26cb78f4",
+    "title": "Taksim'de Kadına Cinsel Saldırı Olayında 2 Şüpheli Tutuklandı",
+    "title_en": "2 Suspects Arrested in Sexual Assault Incident Against a Woman in Taksim",
+    "summary": "İstanbul Beyoğlu Taksim Meydanı'nda bir kadına cinsel saldırıda bulunduğu belirlenen ve olayı kaydeden 2 şüpheli, polis ekiplerince yakalanarak çıkarıldıkları mahkemece tutuklandı.",
+    "summary_en": "Two suspects identified as carrying out and recording a sexual assault against a woman in Taksim Square, Istanbul, were captured by police and arrested by the court.",
+    "date": "2023-12-20",
+    "area": "Taksim",
+    "district": "Beyoğlu",
+    "province": "İstanbul",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı",
+    "legal_en": "Sexual assault",
+    "sources": [
+      {
+        "publisher": "habokado.com",
+        "url": "https://www.habokado.com/haber/ankarada-kacakcilik-operasyonu-bin-385-adet-kacak-elektronik-sigaraya-el-konuldu/18453170/"
+      }
+    ],
+    "source": "habokado.com",
+    "url": "https://www.habokado.com/haber/ankarada-kacakcilik-operasyonu-bin-385-adet-kacak-elektronik-sigaraya-el-konuldu/18453170/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-26T11:47:20.843870+00:00"
+  },
+  {
+    "id": "REVIEW-94a8c4f10932",
+    "status": "review",
+    "reason": "The article is a political news report about a party member's speech and meetings, and does not describe any public-interest incident such as violence, crime, or abuse.",
+    "source": "dostbeykoz.com",
+    "url": "https://dostbeykoz.com/berhan-simsek-beykozda-partililerle-bir-araya-geldi/",
+    "title": "Berhan Şimşek Beykoz’da partililerle bir araya geldi - Dost Beykoz"
+  },
+  {
+    "id": "REVIEW-9f171d41ab37",
+    "status": "review",
+    "reason": "The text is an opinion piece/editorial discussing social media regulations, child safety online, and legal requirements for platforms in Turkey, rather than reporting a specific verified criminal incident.",
+    "source": "mynet.com",
+    "url": "https://www.mynet.com/haber/cocuk-istismari-riski-ortadayken-sosyal-medya-devleri-neyi-bekliyor-110107326408",
+    "title": "Çocuk istismarı riski ortadayken sosyal medya devleri neyi bekliyor? - Mynet"
+  },
+  {
+    "id": "REVIEW-94ff57393675",
+    "status": "review",
+    "reason": "The text is an opinion piece and news commentary discussing digital safety regulations and social media policies regarding children, rather than reporting a specific verifiable criminal incident.",
+    "source": "haber7.com",
+    "url": "https://www.haber7.com/guncel/haber/3687400-turkiye-cocuk-istismarina-dur-dedi-sosyal-medya-devleri-neyi-bekliyor",
+    "title": "Türkiye çocuk istismarına ‘Dur’ dedi: Sosyal medya devleri neyi bekliyor - Haber 7"
   }
 ]
