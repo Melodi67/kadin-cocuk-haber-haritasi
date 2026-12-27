@@ -5530,5 +5530,133 @@
     "source": "haber7.com",
     "url": "https://www.haber7.com/guncel/haber/3687400-turkiye-cocuk-istismarina-dur-dedi-sosyal-medya-devleri-neyi-bekliyor",
     "title": "Türkiye çocuk istismarına ‘Dur’ dedi: Sosyal medya devleri neyi bekliyor - Haber 7"
+  },
+  {
+    "id": "AUTO-edb846058e72",
+    "title": "İstanbul'da Tiyatro Kurucusuna Cinsel Saldırı ve Tehdit Davası",
+    "title_en": "Sexual Assault and Threat Trial Against Theatre Founder in Istanbul",
+    "summary": "İstanbul'da Şişli'de bir tiyatro yöneticisi hakkında, oyunculuk hayali kuran bir kadını cinsel saldırıya maruz bıraktığı ve silahla tehdit ettiği iddiasıyla 19 yıla kadar hapis istemiyle dava açıldı.",
+    "summary_en": "A lawsuit demanding up to 19 years in prison was filed in Istanbul against a theatre manager for allegedly sexually assaulting and threatening a woman with a firearm.",
+    "date": "2024-01-01",
+    "area": "Mecidiyeköy",
+    "district": "Şişli",
+    "province": "İstanbul",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Nitelikli cinsel saldırı, kadınlara karşı silahlı tehdit",
+    "legal_en": "Qualified sexual assault, armed threat against women",
+    "sources": [
+      {
+        "publisher": "sozcu.com.tr",
+        "url": "https://www.sozcu.com.tr/sanat-dunyasini-sarsan-taciz-skandali-unlu-isim-icin-harekete-gecildi-p393974"
+      }
+    ],
+    "source": "sozcu.com.tr",
+    "url": "https://www.sozcu.com.tr/sanat-dunyasini-sarsan-taciz-skandali-unlu-isim-icin-harekete-gecildi-p393974",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-27T11:54:26.531943+00:00"
+  },
+  {
+    "id": "AUTO-b5512750ff0f",
+    "title": "Pendik’teki Çocuk İstismarı Davasında İstinaftan Bozma Kararı",
+    "title_en": "Appellate Court Reverses Decision in Pendik Child Abuse Case",
+    "summary": "İstanbul Pendik'te yıllar önce çocuk yaşta bir kişiye yönelik cinsel istismar, kişiyi hürriyetinden yoksun kılma ve cinsel taciz iddialarıyla açılan davada istinaf mahkemesi bozma kararı verdi. Yargılama süreci devam etmektedir.",
+    "summary_en": "The appellate court has reversed a decision in a trial concerning allegations of child sexual abuse, deprivation of liberty, and sexual harassment that occurred years ago in Istanbul's Pendik district. The judicial process is ongoing.",
+    "date": "2009-01-01",
+    "area": "",
+    "district": "Pendik",
+    "province": "İstanbul",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun nitelikli cinsel istismarı, kişiyi hürriyetinden yoksun kılma, cinsel taciz",
+    "legal_en": "Qualified sexual abuse of a child, deprivation of liberty, sexual harassment",
+    "sources": [
+      {
+        "publisher": "adliyehaber.com.tr",
+        "url": "https://www.adliyehaber.com.tr/cezaevinden-izne-cikinca-olcay-yalcinin-davasinda-istinaftan-bozma-karari/"
+      }
+    ],
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/cezaevinden-izne-cikinca-olcay-yalcinin-davasinda-istinaftan-bozma-karari/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-27T11:54:26.531979+00:00"
+  },
+  {
+    "id": "AUTO-6542511b74f0",
+    "title": "Çapa Tıp Fakültesi'nde Tuvalette Gizli Çekim Skandalı: 8 yıla kadar hapis istemi",
+    "title_en": "Secret Recording Scandal at Çapa Medical Faculty: Up to 8 years in prison requested",
+    "summary": "İstanbul'daki bir tıp fakültesinde çalışan kadın personeli tuvalette cep telefonuyla gizlice kayda alan bir şüpheli hakkında soruşturma başlatılarak 2 yıl 3 aydan 8 yıla kadar hapis cezası talep edildi.",
+    "summary_en": "An investigation was launched against a suspect who secretly recorded female staff in a hospital restroom with a cell phone, requesting up to 8 years in prison.",
+    "date": "2026-10-15",
+    "area": "",
+    "district": "Fatih",
+    "province": "İstanbul",
+    "category": "sexual_harassment",
+    "type": "sexual_harassment",
+    "legal": "Özel hayatın gizliliğini ihlal etmek ve cinsel taciz",
+    "legal_en": "Violation of privacy and sexual harassment",
+    "sources": [
+      {
+        "publisher": "turkiyegazetesi.com.tr",
+        "url": "https://www.turkiyegazetesi.com.tr/gundem/capa-tip-fakultesinde-cirkin-skandal-kadin-calisanlari-tuvalette-gizlice-kaydetti-8-y-1838641"
+      }
+    ],
+    "source": "turkiyegazetesi.com.tr",
+    "url": "https://www.turkiyegazetesi.com.tr/gundem/capa-tip-fakultesinde-cirkin-skandal-kadin-calisanlari-tuvalette-gizlice-kaydetti-8-y-1838641",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-27T11:54:26.531998+00:00"
+  },
+  {
+    "id": "AUTO-c55d2e0140b0",
+    "title": "Tiyatro Seçmelerinde Cinsel Saldırı ve Tehdit İddiasına 19 Yıl Hapis İstemi",
+    "title_en": "19-Year Prison Demand Over Alleged Sexual Assault and Threats at Theater Auditions",
+    "summary": "İstanbul'da bir tiyatro kurucusunun, oyuncu seçmesine başvuran genç kadına yönelik nitelikli cinsel saldırı ve silahlı tehdit suçlarından 19 yıla kadar hapis istemiyle yargılanması talep edildi.",
+    "summary_en": "A theater founder in Istanbul faces up to 19 years in prison on charges of aggravated sexual assault and armed threats against a young woman who applied for an audition.",
+    "date": "",
+    "area": "Mecidiyeköy",
+    "district": "Şişli",
+    "province": "İstanbul",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Nitelikli cinsel saldırı ve kadına karşı silahlı tehdit",
+    "legal_en": "Aggravated sexual assault and armed threat against a woman",
+    "sources": [
+      {
+        "publisher": "patronlardunyasi.com",
+        "url": "https://www.patronlardunyasi.com/oyuncu-secmesine-basvuran-genc-kadina-cinsel-saldiri-ve-silahli-tehdit-iddiasi-tiyatro-kurucusu-hakkinda-19-yila-kadar-hapis-istendi"
+      }
+    ],
+    "source": "patronlardunyasi.com",
+    "url": "https://www.patronlardunyasi.com/oyuncu-secmesine-basvuran-genc-kadina-cinsel-saldiri-ve-silahli-tehdit-iddiasi-tiyatro-kurucusu-hakkinda-19-yila-kadar-hapis-istendi",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-27T11:54:26.532016+00:00"
+  },
+  {
+    "id": "REVIEW-22e81c2889a6",
+    "status": "review",
+    "reason": "The article is about a business and lifestyle news piece regarding a restaurant chain expanding to Turkey, not a public-interest safety incident, crime, or violence event.",
+    "source": "patronlardunyasi.com",
+    "url": "https://www.patronlardunyasi.com/interin-efsane-baskani-morattinin-torununun-yatirimcisi-oldugu-italyan-restoran-zinciri-poke-house-turkiyeye-geliyor",
+    "title": "Inter'in efsane başkanı Moratti'nin torununun yatırımcısı olduğu İtalyan restoran zinciri Poke House Türkiye'ye geliyor - Patronlar Dünyası"
+  },
+  {
+    "id": "REVIEW-edf51a799727",
+    "status": "review",
+    "reason": "The article discusses economic forecasts, minimum wage predictions, and potential election dates by international financial institutions, which does not constitute a public-interest safety incident suitable for the map.",
+    "source": "patronlardunyasi.com",
+    "url": "https://www.patronlardunyasi.com/jpmorgan-asgari-ucreti-bildi-turkiyedeki-baskanlik-secimi-icin-nisan-2028-tarihini-verdi",
+    "title": "JPMorgan asgari ücreti bildi, Türkiye’deki başkanlık seçimi için Nisan 2028 tarihini verdi - Patronlar Dünyası"
   }
 ]
