@@ -5658,5 +5658,93 @@
     "source": "patronlardunyasi.com",
     "url": "https://www.patronlardunyasi.com/jpmorgan-asgari-ucreti-bildi-turkiyedeki-baskanlik-secimi-icin-nisan-2028-tarihini-verdi",
     "title": "JPMorgan asgari ücreti bildi, Türkiye’deki başkanlık seçimi için Nisan 2028 tarihini verdi - Patronlar Dünyası"
+  },
+  {
+    "id": "AUTO-145aa294c746",
+    "title": "Gönyeli'de Cinsel Taciz ve Saldırı Olayı",
+    "title_en": "Sexual Harassment and Assault Incident in Gönyeli",
+    "summary": "Gönyeli'de sokakta yürüyen bir kadına cinsel saldırıda bulunup cinsel organını gösteren zanlı, çıkarıldığı mahkemece tutuklanarak cezaevine gönderildi.",
+    "summary_en": "A suspect who committed sexual assault and harassment against a woman walking on the street in Gönyeli was arrested and sent to prison by the court.",
+    "date": "2026-12-25",
+    "area": "",
+    "district": "Gönyeli",
+    "province": "Lefkoşa",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Cinsel saldırı ve cinsel taciz",
+    "legal_en": "Sexual assault and sexual harassment",
+    "sources": [
+      {
+        "publisher": "bagimsiz.com",
+        "url": "https://www.bagimsiz.com/sokak-ortasinda-yuruyen-kadini-taciz-etti-sucunu-kabul-eden-zanli-cezaevine-gonderildi"
+      }
+    ],
+    "source": "bagimsiz.com",
+    "url": "https://www.bagimsiz.com/sokak-ortasinda-yuruyen-kadini-taciz-etti-sucunu-kabul-eden-zanli-cezaevine-gonderildi",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-28T14:33:16.195667+00:00"
+  },
+  {
+    "id": "AUTO-dfd4948688f5",
+    "title": "HKG Davası'nda Karar Çıktı",
+    "title_en": "Verdict Reached in HKG Case",
+    "summary": "6 yaşından itibaren istismara maruz kalan mağdurun davasında mahkeme, sanıklara 36 yıl ve 18 yıl 9 ay hapis cezası verdi; annenin dosyası tefrik edildi.",
+    "summary_en": "In the trial regarding the abuse of a minor, the court sentenced the defendants to 36 years and 18 years and 9 months in prison, respectively.",
+    "date": "",
+    "area": "",
+    "district": "",
+    "province": "",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "çocuğun nitelikli cinsel istismarı",
+    "legal_en": "qualified sexual abuse of a child",
+    "sources": [
+      {
+        "publisher": "barobirlik.org.tr",
+        "url": "https://barobirlik.org.tr/Haberler/tubakkom-olarak-basindan-ber-tak-p-ett-g-m-z-hkg-davasi-nin-karar-durusmasinda-da-hazir-bulunduk-85018"
+      }
+    ],
+    "source": "barobirlik.org.tr",
+    "url": "https://barobirlik.org.tr/Haberler/tubakkom-olarak-basindan-ber-tak-p-ett-g-m-z-hkg-davasi-nin-karar-durusmasinda-da-hazir-bulunduk-85018",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-28T14:33:16.195714+00:00"
+  },
+  {
+    "id": "REVIEW-80d71ee79882",
+    "status": "review",
+    "reason": "The incident took place in the United Kingdom, which is outside the scope of Turkish public-interest news mapping.",
+    "source": "bbc.com",
+    "url": "https://www.bbc.com/turkce/articles/c6e33804z2ejo",
+    "title": "Eşini uyuşturup tecavüz eden Philip Young'a müebbet hapis - BBC"
+  },
+  {
+    "id": "REVIEW-6b417f82034b",
+    "status": "review",
+    "reason": "The article is about sports stadium turf replacement and does not involve any incidents related to the categories tracked by the news map (such as violence, assault, or abuse).",
+    "source": "patronlardunyasi.com",
+    "url": "https://www.patronlardunyasi.com/galatasaray-kulubu-rams-parkin-zeminini-yeniliyor",
+    "title": "Galatasaray Kulübü, RAMS Park'ın zeminini yeniliyor - Patronlar Dünyası"
+  },
+  {
+    "id": "REVIEW-01771f7f16a8",
+    "status": "review",
+    "reason": "The event described is a historical incident from 1974 based on press allegations and historical accounts, lacking a specific current local jurisdiction incident suitable for the map.",
+    "source": "mansethaber.com",
+    "url": "https://mansethaber.com/haber/dunya/dialogos-eoka-uyelerinin-1974te-kibrisli-turk-kadin-ve-cocuklara-yonelik-cinsel-saldirilarini-yazdi/",
+    "title": "Dialogos, EOKA üyelerinin 1974'te Kıbrıslı Türk kadın ve çocuklara yönelik cinsel saldırılarını yazdı - Manşet Haber"
+  },
+  {
+    "id": "REVIEW-2f8ed641a879",
+    "status": "review",
+    "reason": "Olay Türkiye sınırları dışında (Ukrayna) gerçekleşmiştir.",
+    "source": "hurriyet.com.tr",
+    "url": "https://www.hurriyet.com.tr/dunya/savasin-diger-yuzu-ukraynali-cocuklara-istismar-tuzagi-43421171",
+    "title": "Savaşın diğer yüzü! Ukraynalı çocuklara istismar tuzağı - Hürriyet"
   }
 ]
