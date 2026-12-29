@@ -5746,5 +5746,101 @@
     "source": "hurriyet.com.tr",
     "url": "https://www.hurriyet.com.tr/dunya/savasin-diger-yuzu-ukraynali-cocuklara-istismar-tuzagi-43421171",
     "title": "Savaşın diğer yüzü! Ukraynalı çocuklara istismar tuzağı - Hürriyet"
+  },
+  {
+    "id": "AUTO-43c6ee4efa35",
+    "title": "Çapa Tıp Fakültesi'nde Gizli Kamera Soruşturmasında İddianame",
+    "title_en": "Indictment Filed in Hidden Camera Investigation at Çapa Medical Faculty",
+    "summary": "İstanbul'daki bir tıp fakültesinde kadın çalışanları tuvalette cep telefonuyla gizlice kayda aldığı iddia edilen şüpheli hakkında 8 yıla kadar hapis cezası istemiyle iddianame hazırlandı.",
+    "summary_en": "An indictment has been filed demanding up to 8 years in prison for a suspect accused of secretly recording female employees with a mobile phone in a hospital restroom in Istanbul.",
+    "date": "",
+    "area": "",
+    "district": "Fatih",
+    "province": "İstanbul",
+    "category": "sexual_harassment",
+    "type": "sexual_harassment",
+    "legal": "Özel hayatın gizliliğini ihlal etmek, Cinsel taciz",
+    "legal_en": "Violation of privacy, Sexual harassment",
+    "sources": [
+      {
+        "publisher": "cnnturk.com",
+        "url": "https://www.cnnturk.com/video/turkiye/hastanede-gizli-kamera-skandali-3515917"
+      }
+    ],
+    "source": "cnnturk.com",
+    "url": "https://www.cnnturk.com/video/turkiye/hastanede-gizli-kamera-skandali-3515917",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-29T13:42:55.627993+00:00"
+  },
+  {
+    "id": "AUTO-a0c52cf51faa",
+    "title": "Konya’da çocuğa cinsel istismar davasında karar: Üç sanığa hapis cezası",
+    "title_en": "Verdict in child sexual abuse case in Konya: Three defendants sentenced to prison",
+    "summary": "Konya'da 11 yaşındaki bir çocuğa yönelik nitelikli cinsel istismar suçlamasıyla yargılanan üç sanık, mahkeme tarafından hapis cezasına çarptırıldı.",
+    "summary_en": "Three defendants prosecuted for qualified sexual abuse against an 11-year-old child in Konya were sentenced to prison by the court.",
+    "date": "",
+    "area": "",
+    "district": "",
+    "province": "Konya",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun nitelikli cinsel istismarı",
+    "legal_en": "Qualified sexual abuse of a child",
+    "sources": [
+      {
+        "publisher": "ajansnews.com.tr",
+        "url": "https://ajansnews.com.tr/yerel-haberler/konyada-11-yasindaki-cocuga-cinsel-istismar-davasinda-karar-uc-saniga-hapis-cezasi/"
+      }
+    ],
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/yerel-haberler/konyada-11-yasindaki-cocuga-cinsel-istismar-davasinda-karar-uc-saniga-hapis-cezasi/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-29T13:42:55.628030+00:00"
+  },
+  {
+    "id": "REVIEW-9177311689ba",
+    "status": "review",
+    "reason": "The article is about the historical transformation and upcoming opening of the Diyarbakır Prison into a memorial museum and cultural center, not a current public-interest crime incident meeting the mapping criteria.",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/yerel-haberler/diyarbakir-cezaevinde-donusumde-sona-dogru-acilisi-cumhurbaskani-erdogan-yapacak/",
+    "title": "Diyarbakır Cezaevi’nde Dönüşümde Sona Doğru: Açılışı Cumhurbaşkanı Erdoğan Yapacak - Ajans News"
+  },
+  {
+    "id": "REVIEW-b89ba7353f4a",
+    "status": "review",
+    "reason": "The article is about a political meeting and the formation of a coordination body related to a peace process, which does not constitute a public-interest crime incident report within the required categories.",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/siyaset/imralida-kritik-toplanti-baris-ve-demokratik-toplum-koordinasyonu-kuruldu/",
+    "title": "İmralı’da Kritik Toplantı: “Barış ve Demokratik Toplum Koordinasyonu” Kuruldu - Ajans News"
+  },
+  {
+    "id": "REVIEW-daf353ef8f3d",
+    "status": "review",
+    "reason": "The article is about a political new year message and general political commentary from a politician in prison, not an incident falling under the required categories (such as gender-based violence, child abuse, etc.).",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/siyaset/demirtastan-yeni-yil-cagrisi-kalici-baris-icin-tum-partilerin-sorumlulugu-var/",
+    "title": "Demirtaş’tan Yeni Yıl Çağrısı: “Kalıcı Barış İçin Tüm Partilerin Sorumluluğu Var” - Ajans News"
+  },
+  {
+    "id": "REVIEW-e6b0d795d4ae",
+    "status": "review",
+    "reason": "The incident occurred in London, United Kingdom, which is outside Turkey. This project maps incidents in Turkey.",
+    "source": "odakgazetesi.com",
+    "url": "https://www.odakgazetesi.com/avmde-dehset-5-dakika-icinde-3-kadina-cinsel-saldiri",
+    "title": "AVM’de dehşet! 5 dakika içinde 3 kadına cinsel saldırı - Odakgazetesi"
+  },
+  {
+    "id": "REVIEW-89eae9e1b855",
+    "status": "review",
+    "reason": "The article discusses proposed legislative changes and future plans regarding the penal and execution system for the year 2027, rather than reporting a specific criminal incident.",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/siyaset/infaz-sisteminde-koklu-degisiklik-hazirligi-2027de-meclis-gundemine-gelmesi-bekleniyor/",
+    "title": "İnfaz Sisteminde Köklü Değişiklik Hazırlığı: 2027’de Meclis Gündemine Gelmesi Bekleniyor - Ajans News"
   }
 ]
