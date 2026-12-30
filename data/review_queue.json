@@ -5842,5 +5842,37 @@
     "source": "ajansnews.com.tr",
     "url": "https://ajansnews.com.tr/siyaset/infaz-sisteminde-koklu-degisiklik-hazirligi-2027de-meclis-gundemine-gelmesi-bekleniyor/",
     "title": "İnfaz Sisteminde Köklü Değişiklik Hazırlığı: 2027’de Meclis Gündemine Gelmesi Bekleniyor - Ajans News"
+  },
+  {
+    "id": "REVIEW-afe3a1a5fdfe",
+    "status": "review",
+    "reason": "The article is about the announcement of the national minimum wage for 2027, which does not involve a crime, violence, or a public-interest incident relevant to the news map criteria.",
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/son-dakika-2027-asgari-ucret-belli-oldu-asgari-ucrete-yuzde-30-zam-yeni-asgari-ucret-36-bin-521-tl/",
+    "title": "SON DAKİKA: 2027 asgari ücret belli oldu! Asgari ücrete yüzde 30 zam: Yeni asgari ücret 36 bin 521 TL - Adliye Haber"
+  },
+  {
+    "id": "REVIEW-c4aeee797a5a",
+    "status": "review",
+    "reason": "The incident is a general armed attack/homicide at a workplace, not related to gender-based violence, domestic violence, child abuse, or sexual violence falling within the mandated public-interest categories.",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/yerel-haberler/esenyurtta-is-yerine-silahli-saldiri-26-yasindaki-ozcan-ermusat-hayatini-kaybetti/",
+    "title": "Esenyurt’ta İş Yerine Silahlı Saldırı: 26 Yaşındaki Özcan Ermuşat Hayatını Kaybetti - Ajans News"
+  },
+  {
+    "id": "REVIEW-154a4f8a9e46",
+    "status": "review",
+    "reason": "The article is an opinion piece and commentary discussing child labor statistics and systemic issues broadly, rather than reporting a specific verified individual incident with concrete details for a news map.",
+    "source": "evrensel.net",
+    "url": "https://www.evrensel.net/haber/6015954/senenin-87-cocuk-isci-olumunu-konusurken-cocuklar-siyaset-ustu-mudur",
+    "title": "Senenin 87. çocuk işçi ölümünü konuşurken: Çocuklar ‘siyaset üstü’ müdür? - Evrensel"
+  },
+  {
+    "id": "REVIEW-ae29d7ace62e",
+    "status": "review",
+    "reason": "Olay Türkiye sınırları dışında (Londra, İngiltere) gerçekleşmiştir.",
+    "source": "haberler.com",
+    "url": "https://www.haberler.com/haberler/avmde-5-dakika-icinde-birden-cok-kadina-cinsel-20572407-haberi/",
+    "title": "AVM'de 5 dakika içinde birden çok kadına cinsel saldırı - Haberler"
   }
 ]
