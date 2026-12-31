@@ -5874,5 +5874,113 @@
     "source": "haberler.com",
     "url": "https://www.haberler.com/haberler/avmde-5-dakika-icinde-birden-cok-kadina-cinsel-20572407-haberi/",
     "title": "AVM'de 5 dakika içinde birden çok kadına cinsel saldırı - Haberler"
+  },
+  {
+    "id": "AUTO-ca15e97b9f66",
+    "title": "Oyuncuya Yönelik Tehdit Soruşturması",
+    "title_en": "Threat Investigation Regarding an Actress",
+    "summary": "Bir oyuncu, sosyal medya üzerinden kendisine ve ailesine yönelik ölüm ve cinsel saldırı tehditleri aldığını belirterek savcılığa suç duyurusunda bulundu. İstanbul Cumhuriyet Başsavcılığı olayla ilgili soruşturma başlattı.",
+    "summary_en": "An actress filed a criminal complaint with the prosecutor's office stating that she and her family received death and sexual assault threats via social media. The Istanbul Chief Public Prosecutor's Office launched an investigation.",
+    "date": "2025-11-25",
+    "area": "",
+    "district": "",
+    "province": "İstanbul",
+    "category": "sexual_harassment",
+    "type": "sexual_harassment",
+    "legal": "Tehdit ve Cinsel Taciz İddiası",
+    "legal_en": "Allegation of Threat and Sexual Harassment",
+    "sources": [
+      {
+        "publisher": "12punto.com.tr",
+        "url": "https://12punto.com.tr/yasam/oyuncu-beste-kokdemire-olum-ve-cinsel-saldiri-tehdidi-173993"
+      }
+    ],
+    "source": "12punto.com.tr",
+    "url": "https://12punto.com.tr/yasam/oyuncu-beste-kokdemire-olum-ve-cinsel-saldiri-tehdidi-173993",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-31T13:16:18.222348+00:00"
+  },
+  {
+    "id": "AUTO-8a68baa0a199",
+    "title": "Çanakkale'de Celal Şengör'e Yönelik Protesto",
+    "title_en": "Protest Against Celal Şengör in Çanakkale",
+    "summary": "Çanakkale'de düzenlenen bir söyleşide bir grup öğrenci, geçmişteki sözleri nedeniyle Celal Şengör'ü protesto etti.",
+    "summary_en": "A group of students protested Celal Şengör during an event in Çanakkale due to his past statements.",
+    "date": "2026-12-28",
+    "area": "",
+    "district": "",
+    "province": "Çanakkale",
+    "category": "sexual_harassment",
+    "type": "sexual_harassment",
+    "legal": "Söyleşide öğrenci grubu tarafından gerçekleştirilen protesto eylemi",
+    "legal_en": "Protest action carried out by a student group during a talk event",
+    "sources": [
+      {
+        "publisher": "gdhdijital.com",
+        "url": "https://gdhdijital.com/haber/celal-sengor-e-canakkale-protesto-edildi-tacizci-celal-defol-tx77jo2jvk9"
+      }
+    ],
+    "source": "gdhdijital.com",
+    "url": "https://gdhdijital.com/haber/celal-sengor-e-canakkale-protesto-edildi-tacizci-celal-defol-tx77jo2jvk9",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-31T13:16:18.222386+00:00"
+  },
+  {
+    "id": "AUTO-c5bc89404153",
+    "title": "Beykoz'da 15 Yaşındaki Çocuğa Yönelik İstismar ve Taciz Davası Açıldı",
+    "title_en": "Trial Opened in Beykoz Over Alleged Abuse and Harassment of a 15-Year-Old Child",
+    "summary": "İstanbul Beykoz'da bir restoranda çalışan 15 yaşındaki çocuğa Snapchat üzerinden mesajlar gönderdiği, iş yerinde fiziksel tacizde bulunduğu ve tehdit ettiği öne sürülen şüpheli hakkında dava açıldı.",
+    "summary_en": "A trial has been opened against a suspect accused of sending messages via Snapchat, committing physical harassment at the workplace, and threatening a 15-year-old child working at a restaurant in Beykoz, Istanbul.",
+    "date": "2024-10-30",
+    "area": "Çavuşbaşı",
+    "district": "Beykoz",
+    "province": "İstanbul",
+    "category": "child_abuse",
+    "type": "child_abuse",
+    "legal": "Çocuğun cinsel istismarı, cinsel taciz, tehdit",
+    "legal_en": "Child sexual abuse, sexual harassment, criminal threat",
+    "sources": [
+      {
+        "publisher": "adliyehaber.com.tr",
+        "url": "https://www.adliyehaber.com.tr/beykozda-ozbek-garson-begzodjon-kuchkorov-hakkinda-uc-ayri-suclama/"
+      }
+    ],
+    "source": "adliyehaber.com.tr",
+    "url": "https://www.adliyehaber.com.tr/beykozda-ozbek-garson-begzodjon-kuchkorov-hakkinda-uc-ayri-suclama/",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2026-12-31T13:16:18.222405+00:00"
+  },
+  {
+    "id": "REVIEW-5e3c72caf35e",
+    "status": "review",
+    "reason": "The incident is a traffic accident, which does not fall under the targeted categories of gender-based violence, child abuse, or sexual assault/harassment.",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/yerel-haberler/diyarbakir-buyuksehir-belediyesinden-erzurumdaki-otobus-kazasi-icin-ulasim-destegi/",
+    "title": "Diyarbakır Büyükşehir Belediyesi’nden Erzurum’daki otobüs kazası için ulaşım desteği - Ajans News"
+  },
+  {
+    "id": "REVIEW-8f2d3cecfe99",
+    "status": "review",
+    "reason": "The article is an opinion/news analysis piece discussing social media regulations and general child safety online in Turkey, rather than reporting a specific, verifiable criminal incident.",
+    "source": "ahaber.com.tr",
+    "url": "https://www.ahaber.com.tr/gundem/2026/12/23/sosyal-medya-devleri-ne-bekliyor-masadaki-7-kritik-soru-turkiyeden-kazanan-turkiyenin-kurallarina-uyacak",
+    "title": "Sosyal medya devleri ne bekliyor? Masadaki 7 kritik soru! \"Türkiye'den kazanan Türkiye'nin kurallarına uyacak\" - A Haber"
+  },
+  {
+    "id": "REVIEW-6caed2ff7747",
+    "status": "review",
+    "reason": "The article is about a public health service disruption (broken tomography device causing long queues) rather than a safety incident falling under the specified categories (sexual assault, harassment, domestic violence, femicide, child abuse, or other violent crimes/accidents).",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/yerel-haberler/tomografi-krizi-gazi-yasargil-hastanesinde-tek-cihazla-hizmet-tepki-cekiyor/",
+    "title": "Tomografi Krizi: Gazi Yaşargil Hastanesi’nde Tek Cihazla Hizmet Tepki Çekiyor - Ajans News"
   }
 ]
