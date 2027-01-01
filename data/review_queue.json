@@ -5982,5 +5982,57 @@
     "source": "ajansnews.com.tr",
     "url": "https://ajansnews.com.tr/yerel-haberler/tomografi-krizi-gazi-yasargil-hastanesinde-tek-cihazla-hizmet-tepki-cekiyor/",
     "title": "Tomografi Krizi: Gazi Yaşargil Hastanesi’nde Tek Cihazla Hizmet Tepki Çekiyor - Ajans News"
+  },
+  {
+    "id": "AUTO-f910db8e827d",
+    "title": "Gazimağusa'da Engelli Genç Kadına Cinsel Saldırı İddiasıyla Tutuklama",
+    "title_en": "Arrest in Famagusta Over Alleged Sexual Assault Against Disabled Young Woman",
+    "summary": "Gazimağusa'da 19 yaşındaki engelli genç kadına cinsel saldırıda bulunarak hamile kalmasına neden olduğu iddia edilen bir kişi tutuklandı. Mahkeme, zanlının 2 gün süreyle tutuklu kalmasına karar verdi.",
+    "summary_en": "A man was arrested in Famagusta on allegations of sexually assaulting a 19-year-old disabled young woman and causing her pregnancy. The court ordered the suspect to be detained for 2 days.",
+    "date": "2026-12-27",
+    "area": "",
+    "district": "",
+    "province": "Gazimağusa",
+    "category": "sexual_assault",
+    "type": "sexual_assault",
+    "legal": "Nitelikli cinsel saldırı ve kişiyi hürriyetinden yoksun kılma iddialarıyla soruşturma başlatılmıştır.",
+    "legal_en": "An investigation has been launched on allegations of aggravated sexual assault.",
+    "sources": [
+      {
+        "publisher": "haberkibris.com",
+        "url": "https://haberkibris.com/gazimagusada-korkunc-iddia-engelli-genc-kadina-cinsel-saldiri-1806-2026-12-28.html"
+      }
+    ],
+    "source": "haberkibris.com",
+    "url": "https://haberkibris.com/gazimagusada-korkunc-iddia-engelli-genc-kadina-cinsel-saldiri-1806-2026-12-28.html",
+    "verification": "needs_review",
+    "location_precision": "approximate_neighborhood",
+    "review_required": true,
+    "status": "review",
+    "checked_at": "2027-01-01T13:47:44.376002+00:00"
+  },
+  {
+    "id": "REVIEW-9bd7eb337611",
+    "status": "review",
+    "reason": "The incident is a routine drug trafficking and possession operation involving law enforcement, which does not fall under the targeted categories of gender-based violence, domestic violence, child abuse, sexual assault, or harassment.",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/yerel-haberler/diyarbakirda-uyusturucu-operasyonlari-20-supheliye-islem-yapildi/",
+    "title": "Diyarbakır’da Uyuşturucu Operasyonları: 20 Şüpheliye İşlem Yapıldı - Ajans News"
+  },
+  {
+    "id": "REVIEW-e96b78b1b125",
+    "status": "review",
+    "reason": "Genel güvenlik operasyonu ve aranan şahısların yakalanması haberi; haritalandırılabilir spesifik bir bireysel şiddet veya suç vakası içermiyor.",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/yerel-haberler/diyarbakirda-jandarma-operasyonu-108-aranan-sahis-adliyeye-sevk-edildi/",
+    "title": "Diyarbakır’da jandarma operasyonu: 108 aranan şahıs adliyeye sevk edildi - Ajans News"
+  },
+  {
+    "id": "REVIEW-7a90f678ff0a",
+    "status": "review",
+    "reason": "The incident is a traffic accident involving a train and a car, which does not fall under the required categories of gender-based violence, domestic violence, child abuse, sexual assault, or harassment.",
+    "source": "ajansnews.com.tr",
+    "url": "https://ajansnews.com.tr/yerel-haberler/diyarbakirda-raydan-gecmeye-calisan-otomobile-tren-carpti-1-yarali/",
+    "title": "Diyarbakır’da raydan geçmeye çalışan otomobile tren çarptı: 1 yaralı - Ajans News"
   }
 ]
